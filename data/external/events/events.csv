@@ -8492,7 +8492,7 @@ date,time_et,event,symbol,detail,scheduled
 2026-11-25,08:30,PCE / personal income,,Personal Income and Outlays,False
 2026-11-25,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),False
 2026-11-25,10:30,EIA petroleum,,Weekly Petroleum Status Report,False
-2026-12-01,10:00,JOLTS,,Job Openings and Labor Turnover Survey,True
+2026-12-01,10:00,JOLTS,,Job Openings and Labor Turnover Survey,False
 2026-12-02,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),True
 2026-12-03,08:30,Jobless claims,,Unemployment Insurance Weekly Claims Report,True
 2026-12-03,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),True
@@ -8531,6 +8531,7 @@ date,time_et,event,symbol,detail,scheduled
 2027-01-27,16:00,Earnings,META,after close,True
 2027-01-27,16:00,Earnings,MSFT,after close,True
 2027-01-27,16:00,Earnings,TSLA,after close,True
+2027-01-28,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),True
 2027-01-28,16:00,Earnings,AAPL,after close,True
 2027-02-01,16:00,Earnings,PLTR,after close,True
 2027-02-02,16:00,Earnings,AMD,after close,True
