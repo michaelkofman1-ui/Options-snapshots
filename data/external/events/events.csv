@@ -8493,7 +8493,7 @@ date,time_et,event,symbol,detail,scheduled
 2026-11-25,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),False
 2026-11-25,10:30,EIA petroleum,,Weekly Petroleum Status Report,False
 2026-12-01,10:00,JOLTS,,Job Openings and Labor Turnover Survey,False
-2026-12-02,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),True
+2026-12-02,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),False
 2026-12-03,08:30,Jobless claims,,Unemployment Insurance Weekly Claims Report,True
 2026-12-03,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),True
 2026-12-04,08:30,Jobs report,,Employment Situation,True
