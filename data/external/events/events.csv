@@ -8498,7 +8498,7 @@ date,time_et,event,symbol,detail,scheduled
 2026-12-03,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),False
 2026-12-04,08:30,Jobs report,,Employment Situation,False
 2026-12-08,overnight,RBA,,"RBA board decision (Sydney afternoon, the US night before)",False
-2026-12-09,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),False
+2026-12-09,10:30,EIA petroleum,,Weekly Petroleum Status Report,False
 2026-12-09,14:00,FOMC,,"scheduled, with projections (SEP)",False
 2026-12-09,16:00,Earnings,AVGO,after close,False
 2026-12-10,08:30,CPI,,Consumer Price Index,True
