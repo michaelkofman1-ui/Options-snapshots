@@ -80,3 +80,35 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def test_crypto_sessions_fold_weekend_into_monday_and_drop_open_session():
+    import pandas as pd
+    import feeds_more as M
+    # Hourly bars from Thu 2026-12-10 15:00 CT through Mon 2026-12-14 15:00 CT.
+    idx = pd.date_range("2026-12-10 15:00", "2026-12-14 15:00", freq="h",
+                        tz="America/Chicago", inclusive="left")
+    n = len(idx)
+    h = pd.DataFrame({"Open": range(n), "High": [i + 0.5 for i in range(n)],
+                      "Low": [i - 0.5 for i in range(n)], "Close": [i + 0.25 for i in range(n)],
+                      "Volume": [1] * n}, index=idx.tz_convert("UTC"))
+    now = pd.Timestamp("2026-12-14 16:00", tz="America/Chicago")
+    out = M.session_bars(h, now=now).set_index("date")
+    assert list(out.index) == ["2026-12-11", "2026-12-14"]
+    fri, mon = out.loc["2026-12-11"], out.loc["2026-12-14"]
+    assert fri.volume == 24 and fri.open == 0 and fri.close == 23.25
+    assert mon.volume == 72 and mon.open == 24 and mon.close == n - 1 + 0.25
+    assert (out.low <= out.close).all() and (out.close <= out.high).all()
+    # Before Monday's 15:00 CT close, Monday's session is not kept.
+    early = M.session_bars(h, now=pd.Timestamp("2026-12-14 14:00", tz="America/Chicago"))
+    assert list(early.date) == ["2026-12-11"]
+
+
+def test_crypto_sessions_start_at_cutover():
+    import pandas as pd
+    import feeds_more as M
+    idx = pd.date_range("2026-05-27 15:00", "2026-06-02 15:00", freq="h", tz="America/Chicago",
+                        inclusive="left")
+    h = pd.DataFrame({"Open": 1.0, "High": 2.0, "Low": 0.5, "Close": 1.5, "Volume": 1}, index=idx)
+    out = M.session_bars(h, now=pd.Timestamp("2026-06-03", tz="America/Chicago"))
+    assert list(out.date) == ["2026-06-01", "2026-06-02"]

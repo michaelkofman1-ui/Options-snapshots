@@ -391,8 +391,36 @@ def run_bars(rec: Recorder) -> None:
         rec.add("bars", "FAIL", f"Yahoo download failed: {type(e).__name__}: {str(e)[:150]}",
                 time.monotonic() - t0)
         return
+    # CME crypto futures: sessions rebuilt from hourly bars from the cutover on.
+    # The first rebuild replaces Yahoo's daily rows for those dates, so the
+    # held-close check is skipped once; a marker file records that it ran.
+    crypto: dict = {}
+    try:
+        crypto = M.fetch_crypto_sessions(M.CRYPTO_SESSIONS)
+    except Exception as e:
+        rec.add("bars/crypto-sessions", "FAIL", f"hourly download failed: {type(e).__name__}", 0)
+    for t in M.CRYPTO_SESSIONS:
+        if t not in crypto:
+            rec.add(f"bars/{t} sessions", "FAIL", "no hourly data from Yahoo; kept old rows", 0)
+    marker = bdir / "_crypto_sessions.json"
+    rebuilt = set(json.loads(marker.read_text())) if marker.exists() else set()
+    for t, f in crypto.items():
+        path = bdir / M.bar_file(t)
+        try:
+            if t in rebuilt:
+                check_bar_history(path, f)
+            status, msg = merge_store(path, f, ["date"], revises=True, partial=True)
+            if t not in rebuilt:
+                msg = "rebuilt from hourly bars from " + M.CRYPTO_CUTOVER + ". " + msg
+                rebuilt.add(t)
+                marker.write_text(json.dumps(sorted(rebuilt)) + "\n")
+        except Refused as e:
+            status, msg = "FAIL", str(e)[:300]
+        rec.add(f"bars/{t} sessions", status, msg, 0)
     for t in M.BARS:
         name, path = f"bars/{t}", bdir / M.bar_file(t)
+        if t in M.CRYPTO_SESSIONS and t in held:
+            continue   # held crypto futures take the hourly sessions only, never the daily rows
         if t not in got:
             rec.add(name, "FAIL", "no data from Yahoo", 0)
             continue

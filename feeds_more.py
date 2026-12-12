@@ -125,6 +125,64 @@ def fetch_bars(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
     return out
 
 
+# ── CME crypto futures: sessions from hourly bars ─────────────────────────
+# CME bitcoin and ether futures trade 24/7 since May 29, 2026. Yahoo's daily
+# rows for them stopped lining up with CME trade dates (weekend rows come and
+# go, a session gets relabelled, closes fall outside their own range). From the
+# cutover we build each session from Yahoo's hourly bars instead: a session
+# runs from 15:00 CT on the prior trade date to 15:00 CT on its own, and
+# weekend hours fold into Monday, so the rows stay weekday-only as backtested.
+CRYPTO_SESSIONS = ["BTC=F", "ETH=F"]
+CRYPTO_CUTOVER = "2026-06-01"       # first trade date fully on the 24/7 schedule
+CT = "America/Chicago"
+
+
+def session_bars(hourly: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Hourly OHLCV (tz-aware index, bar start times) -> one row per CME trade
+    date from CRYPTO_CUTOVER on. Only sessions that have closed are kept."""
+    if hourly.empty:
+        return pd.DataFrame(columns=["date", "open", "high", "low", "close", "volume"])
+    h = hourly.copy()
+    h.columns = [str(c).lower() for c in h.columns]
+    h = h.dropna(subset=["close"])
+    idx = pd.to_datetime(h.index)
+    idx = idx.tz_localize("UTC") if idx.tz is None else idx
+    ct = idx.tz_convert(CT)
+    # A bar starting at or after 15:00 CT belongs to the next trade date.
+    td = (ct.tz_localize(None) + pd.Timedelta(hours=9)).normalize()
+    # Saturday and Sunday roll into Monday.
+    wd = td.weekday
+    td = td + pd.to_timedelta(((7 - wd) % 7).where(wd >= 5, 0), unit="D")
+    h["date"] = td.strftime("%Y-%m-%d")
+    g = h.groupby("date", sort=True)
+    out = pd.DataFrame({"open": g["open"].first(), "high": g["high"].max(),
+                        "low": g["low"].min(), "close": g["close"].last(),
+                        "volume": g["volume"].sum() if "volume" in h else 0})
+    now = pd.Timestamp.now(tz=CT) if now is None else now.tz_convert(CT)
+    closes = pd.to_datetime(out.index).tz_localize(CT) + pd.Timedelta(hours=15)
+    out = out[(closes <= now) & (out.index >= CRYPTO_CUTOVER)]
+    out["dividends"], out["splits"] = 0.0, 0.0
+    out.index.name = "date"
+    return out.reset_index()
+
+
+def fetch_crypto_sessions(tickers: list[str]) -> dict[str, pd.DataFrame]:
+    import yfinance as yf
+    out = {}
+    for t in tickers:
+        try:
+            raw = yf.download(t, period="730d", interval="60m", auto_adjust=False,
+                              progress=False, threads=False)
+        except Exception:
+            continue
+        if isinstance(raw.columns, pd.MultiIndex):
+            raw = raw[t] if t in raw.columns.get_level_values(0) else raw.droplevel(1, axis=1)
+        f = session_bars(raw)
+        if not f.empty:
+            out[t] = f
+    return out
+
+
 # ── macro release calendar (FRED) ──────────────────────────────────────────
 def _fred(path: str, **params) -> dict:
     from feeds import http_get
