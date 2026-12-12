@@ -111,6 +111,17 @@ def fetch_bars(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
             continue
         if not f.empty:
             out[t] = f
+    # yfinance's threaded download sometimes drops a ticker with "database is
+    # locked" (its own cache, not Yahoo). Retry those one at a time.
+    for t in [t for t in tickers if t not in out]:
+        try:
+            one = yf.download(t, period=period, interval="1d", auto_adjust=False,
+                              actions=True, group_by="ticker", progress=False, threads=False)
+            f = _frame(one, t, isinstance(one.columns, pd.MultiIndex))
+        except Exception:
+            continue
+        if not f.empty:
+            out[t] = f
     return out
 
 
