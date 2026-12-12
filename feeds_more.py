@@ -52,6 +52,9 @@ BARS = [
     "6E=F", "6J=F", "6B=F", "6A=F", "6C=F", "6S=F", "6M=F", "DX-Y.NYB", "BTC=F", "ETH=F",
     "CL=F", "NG=F", "RB=F", "HO=F", "GC=F", "SI=F", "HG=F", "PL=F", "ZC=F", "ZS=F",
     "ZW=F", "KE=F", "ZL=F", "ZM=F", "KC=F", "SB=F", "CC=F", "CT=F", "LE=F", "HE=F", "^VIX",
+    # vol-of-vol and Nasdaq vol for the VVIX fear fade (Dec 12, 2026: Cboe's
+    # delayed-quote API has refused us since Nov 20; Yahoo daily closes instead)
+    "^VVIX", "^VXN",
 ]
 EARNINGS = ["NVDA", "MSFT", "GOOGL", "AMZN", "META", "AAPL", "AVGO", "TSLA", "AMD",
             "TSM", "ORCL", "PLTR"]
