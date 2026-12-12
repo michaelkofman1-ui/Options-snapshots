@@ -1,0 +1,995 @@
+date,time_et,release,actual,forecast,previous,unit,date_approximate,source,lineage
+2008-03-07,08:30,Payrolls,-63.0,25.0,-17.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-04-04,08:30,Payrolls,-80.0,-50.0,-63.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-04-30,08:30,GDP,0.6,0.2,0.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2008-05-02,08:30,Payrolls,-20.0,-80.0,-80.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-06-06,08:30,Payrolls,-49.0,-57.0,-20.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-07-03,08:30,Payrolls,-62.0,-60.0,-49.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-07-31,08:30,GDP,1.9,2.0,1.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2008-08-01,08:30,Payrolls,-51.0,-75.0,-62.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-08-01,08:30,Unemployment,5.7,5.6,5.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2008-09-05,08:30,Payrolls,-84.0,-73.0,-51.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-09-05,08:30,Unemployment,6.1,5.7,5.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2008-10-03,08:30,Payrolls,-159.0,-100.0,-84.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-10-03,08:30,Unemployment,6.1,6.1,6.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2008-10-30,08:30,GDP,-0.3,-0.5,2.8,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2008-11-07,08:30,Payrolls,-240.0,-200.0,-159.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-11-07,08:30,Unemployment,6.5,6.3,6.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2008-12-05,08:30,Payrolls,-533.0,-320.0,-240.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2008-12-05,08:30,Unemployment,6.7,6.8,6.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2008-12-16,14:00,Fed decision,0.25,0.5,1.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2009-01-09,08:30,Payrolls,-524.0,-475.0,-533.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-01-09,08:30,Unemployment,7.2,7.0,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-01-30,08:30,GDP,-3.8,-5.4,-0.5,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2009-02-06,08:30,Payrolls,-598.0,-530.0,-524.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-02-06,08:30,Unemployment,7.6,7.5,7.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-03-06,08:30,Payrolls,-651.0,-636.0,-598.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-03-06,08:30,Unemployment,8.1,7.9,7.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-04-03,08:30,Payrolls,-663.0,-662.0,-651.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-04-03,08:30,Unemployment,8.5,8.5,8.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-04-29,08:30,GDP,-6.1,-4.9,-6.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2009-05-08,08:30,Payrolls,-539.0,-580.0,-699.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-05-08,08:30,Unemployment,8.9,8.9,8.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-06-05,08:30,Payrolls,-345.0,-521.0,-504.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-06-05,08:30,Unemployment,9.4,9.2,8.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-07-02,08:30,Payrolls,-467.0,-375.0,-322.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-07-02,08:30,Unemployment,9.5,9.6,9.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-07-31,08:30,GDP,-1.0,-1.3,-6.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2009-08-07,08:30,Payrolls,-247.0,-330.0,-443.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-08-07,08:30,Unemployment,9.4,9.6,9.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-09-04,08:30,Payrolls,-216.0,-220.0,-276.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-09-04,08:30,Unemployment,9.7,9.5,9.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-10-02,08:30,Payrolls,-263.0,-190.0,-201.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-10-02,08:30,Unemployment,9.8,9.8,9.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-10-29,08:30,GDP,3.5,3.1,-0.7,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2009-11-06,08:30,Payrolls,-190.0,-166.0,-219.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-11-06,08:30,Unemployment,10.2,9.9,9.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2009-12-04,08:30,Payrolls,-11.0,-114.0,-111.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2009-12-04,08:30,Unemployment,10.0,10.2,10.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-01-08,08:30,Payrolls,-85.0,0.0,4.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-01-08,08:30,Unemployment,10.0,10.1,10.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-01-29,08:30,GDP,5.7,4.5,2.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2010-02-05,08:30,Payrolls,-20.0,15.0,-150.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-02-05,08:30,Unemployment,9.7,10.0,10.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-03-05,08:30,Payrolls,-36.0,-55.0,-26.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-03-05,08:30,Unemployment,9.7,9.8,9.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-04-02,08:30,Payrolls,162.0,190.0,-14.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-04-02,08:30,Unemployment,9.7,9.7,9.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-04-30,08:30,GDP,3.2,3.3,5.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2010-05-07,08:30,Payrolls,290.0,187.0,230.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-05-07,08:30,Unemployment,9.9,9.7,9.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-06-04,08:30,Payrolls,431.0,500.0,290.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-06-04,08:30,Unemployment,9.7,9.8,9.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-07-02,08:30,Payrolls,-125.0,-100.0,433.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-07-02,08:30,Unemployment,9.5,9.8,9.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-07-30,08:30,GDP,2.4,2.5,3.7,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2010-08-06,08:30,Payrolls,-131.0,-65.0,-221.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-08-06,08:30,Unemployment,9.5,9.6,9.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-09-03,08:30,Payrolls,-54.0,-118.0,-54.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-09-03,08:30,Unemployment,9.6,9.6,9.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-10-08,08:30,Payrolls,-95.0,3.0,-57.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-10-08,08:30,Unemployment,9.6,9.7,9.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-10-29,08:30,GDP,2.0,2.0,1.7,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2010-11-05,08:30,Payrolls,151.0,60.0,-41.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-11-05,08:30,Unemployment,9.6,9.6,9.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2010-12-03,08:30,Payrolls,39.0,140.0,172.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2010-12-03,08:30,Unemployment,9.8,9.6,9.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-01-07,08:30,Payrolls,103.0,150.0,71.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-01-07,08:30,Unemployment,9.4,9.7,9.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-01-28,08:30,GDP,3.2,3.6,2.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2011-02-04,08:30,Payrolls,36.0,150.0,121.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-02-04,08:30,Unemployment,9.0,9.6,9.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-03-04,08:30,Payrolls,192.0,180.0,63.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-03-04,08:30,Unemployment,8.9,9.1,9.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-04-01,08:30,Payrolls,216.0,188.0,194.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-04-01,08:30,Unemployment,8.8,8.9,8.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-04-28,08:30,GDP,1.8,1.7,3.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2011-05-06,08:30,Payrolls,244.0,185.0,221.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-05-06,08:30,Unemployment,9.0,8.8,8.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-06-03,08:30,Payrolls,54.0,169.0,232.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-06-03,08:30,Unemployment,9.1,9.0,9.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-07-08,08:30,Payrolls,18.0,89.0,25.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-07-08,08:30,Unemployment,9.2,9.1,9.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-07-29,08:30,GDP,1.3,1.7,0.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2011-08-05,08:30,Payrolls,117.0,95.0,46.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-08-05,08:30,Unemployment,9.1,9.2,9.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-09-02,08:30,Payrolls,0.0,74.0,85.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-09-02,08:30,Unemployment,9.1,9.1,9.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-10-07,08:30,Payrolls,103.0,53.0,57.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-10-07,08:30,Unemployment,9.1,9.1,9.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-10-27,08:30,GDP,2.5,2.4,1.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2011-11-04,08:30,Payrolls,80.0,95.0,158.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-11-04,08:30,Unemployment,9.0,9.1,9.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2011-12-02,08:30,Payrolls,120.0,120.0,100.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2011-12-02,08:30,Unemployment,8.6,9.0,9.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-01-06,08:30,Payrolls,200.0,150.0,100.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-01-06,08:30,Unemployment,8.5,8.7,8.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-01-27,08:30,GDP,2.8,3.0,1.8,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2012-02-03,08:30,Payrolls,243.0,150.0,203.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-02-03,08:30,Unemployment,8.3,8.5,8.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-03-09,08:30,Payrolls,227.0,210.0,284.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-03-09,08:30,Unemployment,8.3,8.3,8.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-04-06,08:30,Payrolls,120.0,203.0,240.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-04-06,08:30,Unemployment,8.2,8.3,8.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-04-27,08:30,GDP,2.2,2.5,3.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2012-05-04,08:30,Payrolls,115.0,170.0,154.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-05-04,08:30,Unemployment,8.1,8.2,8.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-05-15,08:30,CPI,2.3,2.3,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-05-15,08:30,Core CPI,2.3,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-06-01,08:30,Payrolls,69.0,150.0,77.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-06-01,08:30,Unemployment,8.2,8.1,8.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-06-14,08:30,CPI,1.7,1.8,2.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-06-14,08:30,Core CPI,2.3,2.2,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-07-06,08:30,Payrolls,80.0,90.0,77.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-07-06,08:30,Unemployment,8.2,8.2,8.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-07-17,08:30,CPI,1.7,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-07-17,08:30,Core CPI,2.2,2.2,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-07-27,08:30,GDP,1.5,1.5,2.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2012-08-03,08:30,Payrolls,163.0,100.0,64.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-08-03,08:30,Unemployment,8.3,8.2,8.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-08-15,08:30,CPI,1.4,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-08-15,08:30,Core CPI,2.1,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-09-07,08:30,Payrolls,96.0,125.0,141.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-09-07,08:30,Unemployment,8.1,8.3,8.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-09-14,08:30,CPI,1.7,1.7,1.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-09-14,08:30,Core CPI,1.9,2.0,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-10-05,08:30,Payrolls,114.0,113.0,142.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-10-05,08:30,Unemployment,7.8,8.2,8.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-10-16,08:30,CPI,2.0,1.9,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-10-16,08:30,Core CPI,2.0,2.0,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-10-26,08:30,GDP,2.0,1.9,1.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2012-11-02,08:30,Payrolls,171.0,125.0,148.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-11-02,08:30,Unemployment,7.9,7.9,7.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-11-15,08:30,CPI,2.2,2.1,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-11-15,08:30,Core CPI,2.0,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2012-12-07,08:30,Payrolls,146.0,93.0,138.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2012-12-07,08:30,Unemployment,7.7,7.9,7.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2012-12-14,08:30,CPI,1.8,1.9,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2012-12-14,08:30,Core CPI,1.9,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-01-04,08:30,Payrolls,155.0,150.0,161.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-01-04,08:30,Unemployment,7.8,7.7,7.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-01-16,08:30,CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-01-16,08:30,Core CPI,1.9,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-01-30,08:30,GDP,-0.1,1.1,3.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2013-02-01,08:30,Payrolls,157.0,160.0,196.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-02-01,08:30,Unemployment,7.9,7.8,7.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-02-21,08:30,CPI,1.6,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-02-21,08:30,Core CPI,1.9,1.8,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-03-08,08:30,Payrolls,236.0,160.0,119.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-03-08,08:30,Unemployment,7.7,7.9,7.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-03-15,08:30,CPI,2.0,1.9,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-03-15,08:30,Core CPI,2.0,2.0,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-04-05,08:30,Payrolls,88.0,200.0,268.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-04-05,08:30,Unemployment,7.6,7.7,7.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-04-16,08:30,CPI,1.5,1.6,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-04-16,08:30,Core CPI,1.9,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-04-26,08:30,GDP,2.5,3.0,0.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2013-05-03,08:30,Payrolls,165.0,145.0,138.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-05-03,08:30,Unemployment,7.5,7.6,7.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-05-16,08:30,CPI,1.1,1.3,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-05-16,08:30,Core CPI,1.7,1.8,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-06-07,08:30,Payrolls,175.0,170.0,149.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-06-07,08:30,Unemployment,7.6,7.5,7.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-06-18,08:30,CPI,1.4,1.4,1.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-06-18,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-07-05,08:30,Payrolls,195.0,165.0,195.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-07-05,08:30,Unemployment,7.6,7.5,7.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-07-16,08:30,CPI,1.8,1.7,1.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-07-16,08:30,Core CPI,1.6,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-07-31,08:30,GDP,1.7,1.0,1.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2013-08-02,08:30,Payrolls,162.0,184.0,188.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-08-02,08:30,Unemployment,7.4,7.5,7.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-08-15,08:30,CPI,2.0,2.0,1.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-08-15,08:30,Core CPI,1.7,1.7,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-09-06,08:30,Payrolls,169.0,180.0,104.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-09-06,08:30,Unemployment,7.3,7.4,7.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-09-17,08:30,CPI,1.5,1.6,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-09-17,08:30,Core CPI,1.8,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-10-22,08:30,Payrolls,148.0,180.0,193.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-10-22,08:30,Unemployment,7.2,7.3,7.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-10-30,08:30,CPI,1.2,1.2,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-10-30,08:30,Core CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-11-07,08:30,GDP,2.8,2.0,2.5,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2013-11-08,08:30,Payrolls,204.0,125.0,163.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-11-08,08:30,Unemployment,7.3,7.3,7.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-11-20,08:30,CPI,1.0,1.0,1.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-11-20,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2013-12-06,08:30,Payrolls,203.0,180.0,200.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2013-12-06,08:30,Unemployment,7.0,7.2,7.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2013-12-17,08:30,CPI,1.2,1.3,1.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2013-12-17,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-01-10,08:30,Payrolls,74.0,196.0,241.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-01-10,08:30,Unemployment,6.7,7.0,7.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-01-16,08:30,CPI,1.5,1.5,1.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-01-16,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-01-30,08:30,GDP,3.2,3.2,4.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2014-02-07,08:30,Payrolls,113.0,185.0,75.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-02-07,08:30,Unemployment,6.6,6.7,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-02-20,08:30,CPI,1.6,1.6,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-02-20,08:30,Core CPI,1.6,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-03-07,08:30,Payrolls,175.0,149.0,129.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-03-07,08:30,Unemployment,6.7,6.6,6.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-03-18,08:30,CPI,1.1,1.2,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-03-18,08:30,Core CPI,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-04-04,08:30,Payrolls,192.0,200.0,197.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-04-04,08:30,Unemployment,6.7,6.6,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-04-15,08:30,CPI,1.5,1.4,1.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-04-15,08:30,Core CPI,1.7,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-04-30,08:30,GDP,0.1,1.2,2.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2014-05-02,08:30,Payrolls,288.0,210.0,203.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-05-02,08:30,Unemployment,6.3,6.6,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-05-15,08:30,CPI,2.0,2.0,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-05-15,08:30,Core CPI,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-06-06,08:30,Payrolls,217.0,218.0,282.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-06-06,08:30,Unemployment,6.3,6.4,6.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-06-17,08:30,CPI,2.1,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-06-17,08:30,Core CPI,2.0,1.9,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-07-03,08:30,Payrolls,288.0,212.0,224.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-07-03,08:30,Unemployment,6.1,6.3,6.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-07-22,08:30,CPI,2.1,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-07-22,08:30,Core CPI,1.9,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-07-30,08:30,GDP,4.0,3.0,-2.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2014-08-01,08:30,Payrolls,209.0,233.0,298.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-08-01,08:30,Unemployment,6.2,6.1,6.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-08-19,08:30,CPI,2.0,2.0,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-08-19,08:30,Core CPI,1.9,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-09-05,08:30,Payrolls,142.0,225.0,212.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-09-05,08:30,Unemployment,6.1,6.1,6.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-09-17,08:30,CPI,1.7,1.9,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-09-17,08:30,Core CPI,1.7,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-10-03,08:30,Payrolls,248.0,215.0,180.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-10-03,08:30,Unemployment,5.9,6.1,6.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-10-22,08:30,CPI,1.7,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-10-22,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-10-30,08:30,GDP,3.5,3.0,4.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2014-11-07,08:30,Payrolls,214.0,231.0,256.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-11-07,08:30,Unemployment,5.8,5.9,5.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-11-20,08:30,CPI,1.7,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-11-20,08:30,Core CPI,1.8,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2014-11-26,08:30,Core PCE,1.6,1.5,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2014-12-05,08:30,Payrolls,321.0,225.0,243.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2014-12-05,08:30,Unemployment,5.8,5.8,5.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2014-12-17,08:30,CPI,1.3,1.4,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2014-12-17,08:30,Core CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-01-09,08:30,Payrolls,252.0,240.0,353.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-01-09,08:30,Unemployment,5.6,5.7,5.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-01-16,08:30,CPI,0.8,0.7,1.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-01-16,08:30,Core CPI,1.6,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-01-30,08:30,GDP,2.6,3.0,5.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2015-02-02,08:30,Core PCE,1.3,1.3,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-02-06,08:30,Payrolls,257.0,234.0,329.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-02-06,08:30,Unemployment,5.7,5.6,5.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-02-26,08:30,CPI,-0.1,-0.1,0.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-02-26,08:30,Core CPI,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-03-02,08:30,Core PCE,1.3,1.2,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-03-06,08:30,Payrolls,295.0,240.0,239.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-03-06,08:30,Unemployment,5.5,5.6,5.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-03-24,08:30,CPI,0.0,-0.1,-0.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-03-24,08:30,Core CPI,1.7,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-03-30,08:30,Core PCE,1.4,1.3,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-04-03,08:30,Payrolls,126.0,245.0,264.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-04-03,08:30,Unemployment,5.5,5.5,5.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-04-17,08:30,CPI,-0.1,0.1,0.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-04-17,08:30,Core CPI,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-04-29,08:30,GDP,0.2,1.0,2.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2015-04-30,08:30,Core PCE,1.3,1.4,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-05-08,08:30,Payrolls,223.0,224.0,85.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-05-08,08:30,Unemployment,5.4,5.4,5.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-05-22,08:30,CPI,-0.2,-0.1,-0.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-05-22,08:30,Core CPI,1.8,1.7,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-06-01,08:30,Core PCE,1.2,1.3,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-06-05,08:30,Payrolls,280.0,225.0,221.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-06-05,08:30,Unemployment,5.5,5.4,5.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-06-18,08:30,CPI,0.0,0.0,-0.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-06-18,08:30,Core CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-06-25,08:30,Core PCE,1.2,1.2,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-07-02,08:30,Payrolls,223.0,230.0,254.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-07-02,08:30,Unemployment,5.3,5.4,5.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-07-17,08:30,CPI,0.1,0.1,0.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-07-17,08:30,Core CPI,1.8,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-07-30,08:30,GDP,2.3,2.6,0.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2015-08-03,08:30,Core PCE,1.3,1.2,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-08-07,08:30,Payrolls,215.0,223.0,231.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-08-07,08:30,Unemployment,5.3,5.3,5.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-08-19,08:30,CPI,0.2,0.2,0.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-08-19,08:30,Core CPI,1.8,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-08-28,08:30,Core PCE,1.2,1.3,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-09-04,08:30,Payrolls,173.0,220.0,245.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-09-04,08:30,Unemployment,5.1,5.2,5.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-09-16,08:30,CPI,0.2,0.2,0.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-09-16,08:30,Core CPI,1.8,1.9,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-09-28,08:30,Core PCE,1.3,1.2,1.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-10-02,08:30,Payrolls,142.0,203.0,136.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-10-02,08:30,Unemployment,5.1,5.1,5.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-10-15,08:30,CPI,0.0,-0.1,0.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-10-15,08:30,Core CPI,1.9,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-10-29,08:30,GDP,1.5,1.6,3.9,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2015-11-06,08:30,Payrolls,271.0,180.0,137.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-11-06,08:30,Unemployment,5.0,5.1,5.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-11-17,08:30,CPI,0.2,0.1,0.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-11-17,08:30,Core CPI,1.9,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-11-25,08:30,Core PCE,1.3,1.3,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2015-12-04,08:30,Payrolls,211.0,200.0,298.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2015-12-04,08:30,Unemployment,5.0,5.0,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2015-12-15,08:30,CPI,0.5,0.4,0.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2015-12-15,08:30,Core CPI,2.0,2.0,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2015-12-16,14:00,Fed decision,0.5,0.5,0.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2015-12-23,08:30,Core PCE,1.3,1.4,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-01-08,08:30,Payrolls,292.0,200.0,252.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-01-08,08:30,Unemployment,5.0,5.0,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-01-20,08:30,CPI,0.7,0.8,0.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-01-20,08:30,Core CPI,2.1,2.1,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-01-29,08:30,GDP,0.7,0.8,2.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2016-02-01,08:30,Core PCE,1.4,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-02-05,08:30,Payrolls,151.0,190.0,262.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-02-05,08:30,Unemployment,4.9,5.0,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-02-19,08:30,CPI,1.4,1.3,0.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-02-19,08:30,Core CPI,2.2,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-02-26,08:30,Core PCE,1.7,1.5,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-03-04,08:30,Payrolls,242.0,190.0,172.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-03-04,08:30,Unemployment,4.9,4.9,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-03-16,08:30,CPI,1.0,0.9,1.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-03-16,08:30,Core CPI,2.3,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-03-28,08:30,Core PCE,1.7,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-04-01,08:30,Payrolls,215.0,205.0,245.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-04-01,08:30,Unemployment,5.0,4.9,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-04-14,08:30,CPI,0.9,1.1,1.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-04-14,08:30,Core CPI,2.2,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-04-28,08:30,GDP,0.5,0.7,1.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2016-05-06,08:30,Payrolls,160.0,202.0,208.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-05-06,08:30,Unemployment,5.0,5.0,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-05-17,08:30,CPI,1.1,1.1,0.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-05-17,08:30,Core CPI,2.1,2.1,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-05-31,08:30,Core PCE,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-06-03,08:30,Payrolls,38.0,164.0,123.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-06-03,08:30,Unemployment,4.7,4.9,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-06-16,08:30,CPI,1.0,1.1,1.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-06-16,08:30,Core CPI,2.2,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-06-29,08:30,Core PCE,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-07-08,08:30,Payrolls,287.0,175.0,11.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-07-08,08:30,Unemployment,4.9,4.8,4.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-07-15,08:30,CPI,1.0,1.1,1.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-07-15,08:30,Core CPI,2.3,2.3,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-07-29,08:30,GDP,1.2,2.6,0.8,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2016-08-02,08:30,Core PCE,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-08-05,08:30,Payrolls,255.0,180.0,292.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-08-05,08:30,Unemployment,4.9,4.8,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-08-16,08:30,CPI,0.8,0.9,1.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-08-16,08:30,Core CPI,2.2,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-08-29,08:30,Core PCE,1.6,1.5,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-09-02,08:30,Payrolls,151.0,180.0,275.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-09-02,08:30,Unemployment,4.9,4.8,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-09-16,08:30,CPI,1.1,1.0,0.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-09-16,08:30,Core CPI,2.3,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-09-30,08:30,Core PCE,1.7,1.7,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-10-07,08:30,Payrolls,156.0,175.0,167.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-10-07,08:30,Unemployment,5.0,4.9,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-10-18,08:30,CPI,1.5,1.5,1.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-10-18,08:30,Core CPI,2.2,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-10-28,08:30,GDP,2.9,2.5,1.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2016-10-31,08:30,Core PCE,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2016-11-04,08:30,Payrolls,161.0,175.0,191.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-11-04,08:30,Unemployment,4.9,4.9,5.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-11-17,08:30,CPI,1.6,1.6,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-11-17,08:30,Core CPI,2.1,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2016-12-02,08:30,Payrolls,178.0,175.0,142.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2016-12-02,08:30,Unemployment,4.6,4.9,4.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2016-12-14,14:00,Fed decision,0.75,0.75,0.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2016-12-15,08:30,CPI,1.7,1.7,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2016-12-15,08:30,Core CPI,2.1,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-01-06,08:30,Payrolls,156.0,178.0,204.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-01-06,08:30,Unemployment,4.7,4.7,4.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-01-18,08:30,CPI,2.1,2.1,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-01-18,08:30,Core CPI,2.2,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-01-27,08:30,GDP,1.9,2.2,3.5,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2017-01-30,08:30,Core PCE,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-02-03,08:30,Payrolls,227.0,175.0,157.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-02-03,08:30,Unemployment,4.8,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-02-15,08:30,CPI,2.5,2.4,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-02-15,08:30,Core CPI,2.3,2.1,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-03-01,08:30,Core PCE,1.7,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-03-10,08:30,Payrolls,235.0,200.0,238.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-03-10,08:30,Unemployment,4.7,4.7,4.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-03-15,08:30,CPI,2.7,2.7,2.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-03-15,08:30,Core CPI,2.2,2.2,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-03-16,14:00,Fed decision,1.0,1.0,0.75,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2017-03-31,08:30,Core PCE,1.8,1.7,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-04-07,08:30,Payrolls,98.0,180.0,219.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-04-07,08:30,Unemployment,4.5,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-04-14,08:30,CPI,2.4,2.6,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-04-14,08:30,Core CPI,2.0,2.3,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-04-28,08:30,GDP,0.7,1.2,2.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2017-05-05,08:30,Payrolls,211.0,185.0,79.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-05-05,08:30,Unemployment,4.4,4.6,4.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-05-12,08:30,CPI,2.2,2.3,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-05-12,08:30,Core CPI,1.9,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-05-30,08:30,Core PCE,1.5,1.5,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-06-02,08:30,Payrolls,138.0,185.0,174.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-06-02,08:30,Unemployment,4.3,4.4,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-06-14,08:30,CPI,1.9,2.0,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-06-14,08:30,Core CPI,1.7,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-06-15,14:00,Fed decision,1.25,1.25,1.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2017-06-30,08:30,Core PCE,1.4,1.4,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-07-07,08:30,Payrolls,222.0,179.0,152.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-07-07,08:30,Unemployment,4.4,4.3,4.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-07-14,08:30,CPI,1.6,1.7,1.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-07-14,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-07-28,08:30,GDP,2.6,2.6,1.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2017-08-01,08:30,Core PCE,1.5,1.3,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-08-04,08:30,Payrolls,209.0,183.0,231.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-08-04,08:30,Unemployment,4.3,4.3,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-08-11,08:30,CPI,1.7,1.8,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-08-11,08:30,Core CPI,1.7,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-08-31,08:30,Core PCE,1.4,1.4,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-09-01,08:30,Payrolls,156.0,180.0,189.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-09-01,08:30,Unemployment,4.4,4.3,4.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-09-14,08:30,CPI,1.9,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-09-14,08:30,Core CPI,1.7,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-09-29,08:30,Core PCE,1.3,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-10-06,08:30,Payrolls,-33.0,90.0,169.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-10-06,08:30,Unemployment,4.2,4.4,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-10-13,08:30,CPI,2.2,2.3,1.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-10-13,08:30,Core CPI,1.7,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-10-27,08:30,GDP,3.0,2.5,3.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2017-10-30,08:30,Core PCE,1.3,1.3,1.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-11-03,08:30,Payrolls,261.0,310.0,18.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-11-03,08:30,Unemployment,4.1,4.2,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-11-15,08:30,CPI,2.0,2.0,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-11-15,08:30,Core CPI,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-11-30,08:30,Core PCE,1.4,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2017-12-08,08:30,Payrolls,228.0,200.0,244.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2017-12-08,08:30,Unemployment,4.1,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2017-12-13,08:30,CPI,2.2,2.2,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2017-12-13,08:30,Core CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2017-12-14,14:00,Fed decision,1.5,1.5,1.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2017-12-22,08:30,Core PCE,1.5,1.5,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-01-05,08:30,Payrolls,148.0,190.0,252.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-01-05,08:30,Unemployment,4.1,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-01-12,08:30,CPI,2.1,2.1,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-01-12,08:30,Core CPI,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-01-26,08:30,GDP,2.6,3.0,3.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2018-01-29,08:30,Core PCE,1.5,1.5,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-02-02,08:30,Payrolls,200.0,184.0,160.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-02-02,08:30,Unemployment,4.1,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-02-14,08:30,CPI,2.1,1.9,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-02-14,08:30,Core CPI,1.8,1.7,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-03-01,08:30,Core PCE,1.5,1.5,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-03-09,08:30,Payrolls,313.0,200.0,239.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-03-09,08:30,Unemployment,4.1,4.0,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-03-13,08:30,CPI,2.2,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-03-13,08:30,Core CPI,1.8,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-03-22,14:00,Fed decision,1.75,1.75,1.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2018-03-29,08:30,Core PCE,1.6,1.6,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-04-06,08:30,Payrolls,103.0,193.0,326.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-04-06,08:30,Unemployment,4.1,4.0,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-04-11,08:30,CPI,2.4,2.4,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-04-11,08:30,Core CPI,2.1,2.1,1.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-04-27,08:30,GDP,2.3,2.0,2.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2018-04-30,08:30,Core PCE,1.9,1.9,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-05-04,08:30,Payrolls,164.0,189.0,135.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-05-04,08:30,Unemployment,3.9,4.0,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-05-10,08:30,CPI,2.5,2.5,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-05-10,08:30,Core CPI,2.1,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-05-31,08:30,Core PCE,1.8,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-06-01,08:30,Payrolls,223.0,189.0,159.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-06-01,08:30,Unemployment,3.8,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-06-12,08:30,CPI,2.8,2.7,2.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-06-12,08:30,Core CPI,2.2,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-06-14,14:00,Fed decision,2.0,2.0,1.75,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2018-06-29,08:30,Core PCE,2.0,1.9,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-07-06,08:30,Payrolls,213.0,200.0,244.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-07-06,08:30,Unemployment,4.0,3.8,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-07-12,08:30,CPI,2.9,2.9,2.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-07-12,08:30,Core CPI,2.3,2.3,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-07-27,08:30,GDP,4.1,4.1,2.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2018-07-31,08:30,Core PCE,1.9,2.0,1.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-08-03,08:30,Payrolls,157.0,193.0,248.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-08-03,08:30,Unemployment,3.9,3.9,4.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-08-10,08:30,CPI,2.9,3.0,2.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-08-10,08:30,Core CPI,2.4,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-08-30,08:30,Core PCE,2.0,2.0,1.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-09-07,08:30,Payrolls,201.0,191.0,147.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-09-07,08:30,Unemployment,3.9,3.8,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-09-13,08:30,CPI,2.7,2.8,2.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-09-13,08:30,Core CPI,2.2,2.4,2.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-09-27,14:00,Fed decision,2.25,2.25,2.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2018-09-28,08:30,Core PCE,2.0,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-10-05,08:30,Payrolls,134.0,185.0,270.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-10-05,08:30,Unemployment,3.7,3.8,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-10-11,08:30,CPI,2.3,2.4,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-10-11,08:30,Core CPI,2.2,2.3,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-10-26,08:30,GDP,3.5,3.3,4.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2018-10-29,08:30,Core PCE,2.0,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-11-02,08:30,Payrolls,250.0,193.0,118.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-11-02,08:30,Unemployment,3.7,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-11-14,08:30,CPI,2.5,2.5,2.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-11-14,08:30,Core CPI,2.1,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-11-29,08:30,Core PCE,1.8,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2018-12-07,08:30,Payrolls,155.0,200.0,237.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2018-12-07,08:30,Unemployment,3.7,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2018-12-12,08:30,CPI,2.2,2.2,2.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2018-12-12,08:30,Core CPI,2.2,2.2,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2018-12-20,14:00,Fed decision,2.5,2.5,2.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2018-12-21,08:30,Core PCE,1.9,1.9,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-01-04,08:30,Payrolls,312.0,178.0,176.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-01-04,08:30,Unemployment,3.9,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-01-11,08:30,CPI,1.9,1.9,2.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-01-11,08:30,Core CPI,2.2,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-02-01,08:30,Payrolls,304.0,165.0,222.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-02-01,08:30,Unemployment,4.0,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-02-13,08:30,CPI,1.6,1.5,1.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-02-13,08:30,Core CPI,2.2,2.1,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-02-28,08:30,GDP,2.6,2.6,3.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2019-03-01,08:30,Core PCE,1.9,1.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-03-08,08:30,Payrolls,20.0,181.0,311.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-03-08,08:30,Unemployment,3.8,3.9,4.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-03-12,08:30,CPI,1.5,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-03-12,08:30,Core CPI,2.1,2.2,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-03-29,08:30,Core PCE,1.8,1.9,2.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-04-05,08:30,Payrolls,196.0,175.0,33.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-04-05,08:30,Unemployment,3.8,3.8,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-04-10,08:30,CPI,1.9,1.8,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-04-10,08:30,Core CPI,2.0,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-04-26,08:30,GDP,3.2,2.0,2.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2019-04-29,08:30,Core PCE,1.6,1.7,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-05-03,08:30,Payrolls,263.0,181.0,189.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-05-03,08:30,Unemployment,3.6,3.8,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-05-10,08:30,CPI,2.0,2.1,1.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-05-10,08:30,Core CPI,2.1,2.1,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-05-31,08:30,Core PCE,1.6,1.6,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-06-07,08:30,Payrolls,75.0,185.0,224.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-06-07,08:30,Unemployment,3.6,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-06-12,08:30,CPI,1.8,1.9,2.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-06-12,08:30,Core CPI,2.0,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-06-28,08:30,Core PCE,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-07-05,08:30,Payrolls,224.0,160.0,72.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-07-05,08:30,Unemployment,3.7,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-07-11,08:30,CPI,1.6,1.6,1.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-07-11,08:30,Core CPI,2.1,2.0,2.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-07-26,08:30,GDP,2.1,1.8,3.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2019-07-30,08:30,Core PCE,1.6,1.7,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-08-01,14:00,Fed decision,2.25,2.25,2.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2019-08-02,08:30,Payrolls,164.0,164.0,193.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-08-02,08:30,Unemployment,3.7,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-08-13,08:30,CPI,1.8,1.7,1.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-08-13,08:30,Core CPI,2.2,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-08-30,08:30,Core PCE,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-09-06,08:30,Payrolls,130.0,160.0,159.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-09-06,08:30,Unemployment,3.7,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-09-12,08:30,CPI,1.7,1.8,1.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-09-12,08:30,Core CPI,2.4,2.3,2.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-09-19,14:00,Fed decision,2.0,2.0,2.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2019-09-27,08:30,Core PCE,1.8,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-10-04,08:30,Payrolls,136.0,140.0,168.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-10-04,08:30,Unemployment,3.5,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-10-10,08:30,CPI,1.7,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-10-10,08:30,Core CPI,2.4,2.4,2.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-10-30,08:30,GDP,1.9,1.6,2.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2019-10-31,08:30,Core PCE,1.7,1.7,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-10-31,14:00,Fed decision,1.75,1.75,2.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2019-11-01,08:30,Payrolls,128.0,89.0,180.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-11-01,08:30,Unemployment,3.6,3.6,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-11-13,08:30,CPI,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-11-13,08:30,Core CPI,2.3,2.4,2.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-11-27,08:30,Core PCE,1.6,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2019-12-06,08:30,Payrolls,266.0,186.0,156.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2019-12-06,08:30,Unemployment,3.5,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2019-12-11,08:30,CPI,2.1,2.0,1.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2019-12-11,08:30,Core CPI,2.3,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2019-12-20,08:30,Core PCE,1.6,1.6,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-01-10,08:30,Payrolls,145.0,164.0,256.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-01-10,08:30,Unemployment,3.5,3.5,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-01-14,08:30,CPI,2.3,2.3,2.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-01-14,08:30,Core CPI,2.3,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-01-30,08:30,GDP,2.1,2.1,2.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2020-01-31,08:30,Core PCE,1.6,1.6,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-02-07,08:30,Payrolls,225.0,160.0,147.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-02-07,08:30,Unemployment,3.6,3.5,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-02-13,08:30,CPI,2.5,2.4,2.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-02-13,08:30,Core CPI,2.3,2.2,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-02-28,08:30,Core PCE,1.6,1.7,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-03-06,08:30,Payrolls,273.0,175.0,273.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-03-06,08:30,Unemployment,3.5,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-03-11,08:30,CPI,2.3,2.2,2.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-03-11,08:30,Core CPI,2.4,2.3,2.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-03-27,08:30,Core PCE,1.8,1.7,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-04-03,08:30,Payrolls,-701.0,-100.0,275.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-04-03,08:30,Unemployment,4.4,3.8,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-04-10,08:30,CPI,1.5,1.6,2.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-04-10,08:30,Core CPI,2.1,2.3,2.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-04-29,08:30,GDP,-4.8,-4.0,2.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2020-04-30,08:30,Core PCE,1.7,1.6,1.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-05-08,08:30,Payrolls,-20537.0,-22000.0,-870.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-05-08,08:30,Unemployment,14.7,16.0,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-05-12,08:30,CPI,0.3,0.4,1.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-05-12,08:30,Core CPI,1.4,1.7,2.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-05-29,08:30,Core PCE,1.0,1.1,1.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-06-05,08:30,Payrolls,2509.0,-8000.0,-20687.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-06-05,08:30,Unemployment,13.3,19.7,14.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-06-10,08:30,CPI,0.1,0.2,0.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-06-10,08:30,Core CPI,1.2,1.3,1.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-06-26,08:30,Core PCE,1.0,0.9,1.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-07-02,08:30,Payrolls,4800.0,3000.0,2699.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-07-02,08:30,Unemployment,11.1,12.3,13.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-07-14,08:30,CPI,0.6,0.6,0.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-07-14,08:30,Core CPI,1.2,1.1,1.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-07-30,08:30,GDP,-32.9,-34.1,-5.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2020-07-31,08:30,Core PCE,0.9,1.0,1.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-08-07,08:30,Payrolls,1763.0,1600.0,4791.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-08-07,08:30,Unemployment,10.2,10.5,11.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-08-12,08:30,CPI,1.0,0.8,0.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-08-12,08:30,Core CPI,1.6,1.1,1.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-08-28,08:30,Core PCE,1.3,1.2,1.1,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-09-04,08:30,Payrolls,1371.0,1400.0,1734.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-09-04,08:30,Unemployment,8.4,9.8,10.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-09-11,08:30,CPI,1.3,1.2,1.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-09-11,08:30,Core CPI,1.7,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-10-01,08:30,Core PCE,1.6,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-10-02,08:30,Payrolls,661.0,850.0,1489.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-10-02,08:30,Unemployment,7.9,8.2,8.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-10-13,08:30,CPI,1.4,1.4,1.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-10-13,08:30,Core CPI,1.7,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-10-29,08:30,GDP,33.1,31.0,-31.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2020-10-30,08:30,Core PCE,1.5,1.7,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-11-06,08:30,Payrolls,638.0,600.0,672.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-11-06,08:30,Unemployment,6.9,7.7,7.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-11-12,08:30,CPI,1.2,1.3,1.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-11-12,08:30,Core CPI,1.6,1.8,1.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-11-25,08:30,Core PCE,1.4,1.4,1.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2020-12-04,08:30,Payrolls,245.0,469.0,610.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2020-12-04,08:30,Unemployment,6.7,6.8,6.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2020-12-10,08:30,CPI,1.2,1.1,1.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2020-12-10,08:30,Core CPI,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2020-12-23,08:30,Core PCE,1.4,1.5,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-01-08,08:30,Payrolls,-140.0,71.0,336.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-01-08,08:30,Unemployment,6.7,6.8,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-01-13,08:30,CPI,1.4,1.3,1.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-01-13,08:30,Core CPI,1.6,1.6,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-01-28,08:30,GDP,4.0,4.0,33.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2021-01-29,08:30,Core PCE,1.5,1.3,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-02-05,08:30,Payrolls,49.0,50.0,-227.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-02-05,08:30,Unemployment,6.3,6.7,6.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-02-10,08:30,CPI,1.4,1.5,1.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-02-10,08:30,Core CPI,1.4,1.5,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-02-26,08:30,Core PCE,1.5,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-03-05,08:30,Payrolls,379.0,182.0,166.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-03-05,08:30,Unemployment,6.2,6.3,6.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-03-10,08:30,CPI,1.7,1.7,1.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-03-10,08:30,Core CPI,1.3,1.4,1.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-03-26,08:30,Core PCE,1.4,1.5,1.5,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-04-02,08:30,Payrolls,916.0,647.0,468.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-04-02,08:30,Unemployment,6.0,6.0,6.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-04-13,08:30,CPI,2.6,2.5,1.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-04-13,08:30,Core CPI,1.6,1.5,1.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-04-29,08:30,GDP,6.4,6.1,4.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2021-04-30,08:30,Core PCE,1.8,1.8,1.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-05-07,08:30,Payrolls,266.0,978.0,770.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-05-07,08:30,Unemployment,6.1,5.8,6.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-05-12,08:30,CPI,4.2,3.6,2.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-05-12,08:30,Core CPI,3.0,2.3,1.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-05-28,08:30,Core PCE,3.1,2.9,1.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-06-04,08:30,Payrolls,559.0,650.0,278.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-06-04,08:30,Unemployment,5.8,5.9,6.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-06-10,08:30,CPI,5.0,4.7,4.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-06-10,08:30,Core CPI,3.8,3.4,3.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-06-25,08:30,Core PCE,3.4,3.4,3.1,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-07-02,08:30,Payrolls,850.0,700.0,583.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-07-02,08:30,Unemployment,5.9,5.7,5.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-07-13,08:30,CPI,5.4,4.9,5.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-07-13,08:30,Core CPI,4.5,4.0,3.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-07-29,08:30,GDP,6.5,8.5,6.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2021-07-30,08:30,Core PCE,3.5,3.7,3.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-08-06,08:30,Payrolls,943.0,870.0,938.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-08-06,08:30,Unemployment,5.4,5.7,5.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-08-11,08:30,CPI,5.4,5.3,5.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-08-11,08:30,Core CPI,4.3,4.3,4.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-08-27,08:30,Core PCE,3.6,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-09-03,08:30,Payrolls,235.0,750.0,1053.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-09-03,08:30,Unemployment,5.2,5.2,5.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-09-14,08:30,CPI,5.3,5.3,5.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-09-14,08:30,Core CPI,4.0,4.2,4.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-10-01,08:30,Core PCE,3.6,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-10-08,08:30,Payrolls,194.0,500.0,366.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-10-08,08:30,Unemployment,4.8,5.1,5.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-10-13,08:30,CPI,5.4,5.3,5.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-10-13,08:30,Core CPI,4.0,4.0,4.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-10-28,08:30,GDP,2.0,2.7,6.7,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2021-10-29,08:30,Core PCE,3.6,3.7,3.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-11-05,08:30,Payrolls,531.0,450.0,312.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-11-05,08:30,Unemployment,4.6,4.7,4.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-11-10,08:30,CPI,6.2,5.8,5.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-11-10,08:30,Core CPI,4.6,4.3,4.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-11-24,08:30,Core PCE,4.1,4.1,3.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2021-12-03,08:30,Payrolls,210.0,550.0,546.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2021-12-03,08:30,Unemployment,4.2,4.5,4.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2021-12-10,08:30,CPI,6.8,6.8,6.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2021-12-10,08:30,Core CPI,4.9,4.9,4.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2021-12-23,08:30,Core PCE,4.7,4.5,4.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-01-07,08:30,Payrolls,199.0,400.0,249.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-01-07,08:30,Unemployment,3.9,4.1,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-01-12,08:30,CPI,7.0,7.0,6.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-01-12,08:30,Core CPI,5.5,5.4,4.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-01-27,08:30,GDP,6.9,5.5,2.3,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2022-01-28,08:30,Core PCE,4.9,4.8,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-02-04,08:30,Payrolls,467.0,150.0,510.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-02-04,08:30,Unemployment,4.0,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-02-10,08:30,CPI,7.5,7.3,7.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-02-10,08:30,Core CPI,6.0,5.9,5.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-02-25,08:30,Core PCE,5.2,5.1,4.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-03-04,08:30,Payrolls,678.0,400.0,481.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-03-04,08:30,Unemployment,3.8,3.9,4.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-03-10,08:30,CPI,7.9,7.9,7.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-03-10,08:30,Core CPI,6.4,5.9,6.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-03-17,14:00,Fed decision,0.5,0.5,0.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-03-31,08:30,Core PCE,5.4,5.5,5.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-04-01,08:30,Payrolls,431.0,490.0,750.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-04-01,08:30,Unemployment,3.6,3.7,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-04-12,08:30,CPI,8.5,8.4,7.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-04-12,08:30,Core CPI,6.5,6.6,6.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-04-28,08:30,GDP,-1.4,1.1,6.9,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2022-04-29,08:30,Core PCE,5.2,5.3,5.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-05-05,14:00,Fed decision,1.0,1.0,0.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-05-06,08:30,Payrolls,428.0,391.0,428.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-05-06,08:30,Unemployment,3.6,3.5,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-05-11,08:30,CPI,8.3,8.1,8.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-05-11,08:30,Core CPI,6.2,6.0,6.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-05-27,08:30,Core PCE,4.9,4.9,5.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-06-03,08:30,Payrolls,390.0,325.0,436.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-06-03,08:30,Unemployment,3.6,3.5,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-06-10,08:30,CPI,8.6,8.3,8.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-06-10,08:30,Core CPI,6.0,5.9,6.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-06-16,14:00,Fed decision,1.75,1.5,1.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-06-30,08:30,Core PCE,4.7,4.8,4.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-07-08,08:30,Payrolls,372.0,268.0,384.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-07-08,08:30,Unemployment,3.6,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-07-13,08:30,CPI,9.1,8.8,8.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-07-13,08:30,Core CPI,5.9,5.7,6.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-07-28,14:00,Fed decision,2.5,2.5,1.75,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-07-28,08:30,GDP,-0.9,0.5,-1.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2022-07-29,08:30,Core PCE,4.8,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-08-05,08:30,Payrolls,528.0,250.0,398.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-08-05,08:30,Unemployment,3.5,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-08-10,08:30,CPI,8.5,8.7,9.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-08-10,08:30,Core CPI,5.9,6.1,5.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-08-26,08:30,Core PCE,4.6,4.7,4.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-09-02,08:30,Payrolls,315.0,300.0,526.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-09-02,08:30,Unemployment,3.7,3.5,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-09-13,08:30,CPI,8.3,8.1,8.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-09-13,08:30,Core CPI,6.3,6.1,5.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-09-22,14:00,Fed decision,3.25,3.25,2.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-09-30,08:30,Core PCE,4.9,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-10-07,08:30,Payrolls,263.0,250.0,315.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-10-07,08:30,Unemployment,3.5,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-10-13,08:30,CPI,8.2,8.1,8.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-10-13,08:30,Core CPI,6.6,6.5,6.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-10-27,08:30,GDP,2.6,2.4,-0.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2022-10-28,08:30,Core PCE,5.1,5.2,4.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-11-03,14:00,Fed decision,4.0,4.0,3.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-11-04,08:30,Payrolls,261.0,200.0,315.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-11-04,08:30,Unemployment,3.7,3.6,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-11-10,08:30,CPI,7.7,8.0,8.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-11-10,08:30,Core CPI,6.3,6.5,6.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-12-01,08:30,Core PCE,5.0,5.0,5.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2022-12-02,08:30,Payrolls,263.0,200.0,284.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2022-12-02,08:30,Unemployment,3.7,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2022-12-13,08:30,CPI,7.1,7.3,7.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2022-12-13,08:30,Core CPI,6.0,6.1,6.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2022-12-15,14:00,Fed decision,4.5,4.5,4.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2022-12-23,08:30,Core PCE,4.7,4.7,5.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-01-06,08:30,Payrolls,223.0,200.0,256.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-01-06,08:30,Unemployment,3.5,3.7,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-01-12,08:30,CPI,6.5,6.5,7.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-01-12,08:30,Core CPI,5.7,5.7,6.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-01-26,08:30,GDP,2.9,2.6,3.2,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2023-01-27,08:30,Core PCE,4.4,4.4,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-02-02,14:00,Fed decision,4.75,4.75,4.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2023-02-03,08:30,Payrolls,517.0,185.0,260.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-02-03,08:30,Unemployment,3.4,3.6,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-02-14,08:30,CPI,6.4,6.2,6.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-02-14,08:30,Core CPI,5.6,5.5,5.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-02-24,08:30,Core PCE,4.7,4.3,4.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-03-10,08:30,Payrolls,311.0,205.0,504.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-03-10,08:30,Unemployment,3.6,3.4,3.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-03-14,08:30,CPI,6.0,6.0,6.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-03-14,08:30,Core CPI,5.5,5.5,5.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-03-23,14:00,Fed decision,5.0,5.0,4.75,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2023-03-31,08:30,Core PCE,4.6,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-04-07,08:30,Payrolls,236.0,239.0,326.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-04-07,08:30,Unemployment,3.5,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-04-12,08:30,CPI,5.0,5.2,6.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-04-12,08:30,Core CPI,5.6,5.6,5.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-04-27,08:30,GDP,1.1,2.0,2.6,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2023-04-28,08:30,Core PCE,4.6,4.5,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-05-04,14:00,Fed decision,5.25,5.25,5.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2023-05-05,08:30,Payrolls,253.0,180.0,165.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-05-05,08:30,Unemployment,3.4,3.6,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-05-10,08:30,CPI,4.9,5.0,5.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-05-10,08:30,Core CPI,5.5,5.5,5.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-05-26,08:30,Core PCE,4.7,4.6,4.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-06-02,08:30,Payrolls,339.0,180.0,294.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-06-02,08:30,Unemployment,3.7,3.5,3.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-06-13,08:30,CPI,4.0,4.1,4.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-06-13,08:30,Core CPI,5.3,5.3,5.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-06-30,08:30,Core PCE,4.6,4.7,4.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-07-07,08:30,Payrolls,209.0,225.0,306.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-07-07,08:30,Unemployment,3.6,3.6,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-07-12,08:30,CPI,3.0,3.1,4.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-07-12,08:30,Core CPI,4.8,5.0,5.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-07-27,14:00,Fed decision,5.5,5.5,5.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2023-07-27,08:30,GDP,2.4,1.8,2.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2023-07-28,08:30,Core PCE,4.1,4.2,4.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-08-04,08:30,Payrolls,187.0,200.0,185.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-08-04,08:30,Unemployment,3.5,3.6,3.6,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-08-10,08:30,CPI,3.2,3.3,3.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-08-10,08:30,Core CPI,4.7,4.8,4.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-08-31,08:30,Core PCE,4.2,4.2,4.1,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-09-01,08:30,Payrolls,187.0,170.0,157.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-09-01,08:30,Unemployment,3.8,3.5,3.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-09-13,08:30,CPI,3.7,3.6,3.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-09-13,08:30,Core CPI,4.3,4.3,4.7,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-09-29,08:30,Core PCE,3.9,3.9,4.3,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-10-06,08:30,Payrolls,336.0,170.0,227.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-10-06,08:30,Unemployment,3.8,3.7,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-10-12,08:30,CPI,3.7,3.6,3.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-10-12,08:30,Core CPI,4.1,4.1,4.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-10-26,08:30,GDP,4.9,4.3,2.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2023-10-27,08:30,Core PCE,3.7,3.7,3.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-11-03,08:30,Payrolls,150.0,180.0,297.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-11-03,08:30,Unemployment,3.9,3.8,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-11-14,08:30,CPI,3.2,3.3,3.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-11-14,08:30,Core CPI,4.0,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-11-30,08:30,Core PCE,3.5,3.5,3.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2023-12-08,08:30,Payrolls,199.0,180.0,150.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2023-12-08,08:30,Unemployment,3.7,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2023-12-12,08:30,CPI,3.1,3.1,3.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2023-12-12,08:30,Core CPI,4.0,4.0,4.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2023-12-22,08:30,Core PCE,3.2,3.3,3.4,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-01-05,08:30,Payrolls,216.0,170.0,182.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-01-05,08:30,Unemployment,3.7,3.8,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-01-11,08:30,CPI,3.4,3.2,3.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-01-11,08:30,Core CPI,3.9,3.8,4.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-01-25,08:30,GDP,3.3,2.0,4.9,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2024-01-26,08:30,Core PCE,2.9,3.0,3.2,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-02-02,08:30,Payrolls,353.0,187.0,290.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-02-02,08:30,Unemployment,3.7,3.8,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-02-13,08:30,CPI,3.1,2.9,3.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-02-13,08:30,Core CPI,3.9,3.7,3.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-02-29,08:30,Core PCE,2.8,2.8,2.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-03-08,08:30,Payrolls,275.0,198.0,256.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-03-08,08:30,Unemployment,3.9,3.7,3.7,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-03-12,08:30,CPI,3.2,3.1,3.1,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-03-12,08:30,Core CPI,3.8,3.7,3.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-03-29,08:30,Core PCE,2.8,2.8,2.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-04-05,08:30,Payrolls,303.0,212.0,236.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-04-05,08:30,Unemployment,3.8,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-04-10,08:30,CPI,3.5,3.4,3.2,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-04-10,08:30,Core CPI,3.8,3.7,3.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-04-25,08:30,GDP,1.6,2.5,3.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2024-04-26,08:30,Core PCE,2.8,2.6,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-05-03,08:30,Payrolls,175.0,238.0,310.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-05-03,08:30,Unemployment,3.9,3.8,3.8,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-05-15,08:30,CPI,3.4,3.4,3.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-05-15,08:30,Core CPI,3.6,3.6,3.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-05-31,08:30,Core PCE,2.8,2.8,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-06-07,08:30,Payrolls,272.0,182.0,108.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-06-07,08:30,Unemployment,4.0,3.9,3.9,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-06-12,08:30,CPI,3.3,3.4,3.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-06-12,08:30,Core CPI,3.4,3.5,3.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-06-28,08:30,Core PCE,2.6,2.6,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-07-05,08:30,Payrolls,206.0,191.0,216.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-07-05,08:30,Unemployment,4.1,4.0,4.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-07-11,08:30,CPI,3.0,3.1,3.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-07-11,08:30,Core CPI,3.3,3.4,3.4,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-07-25,08:30,GDP,2.8,2.0,1.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2024-07-26,08:30,Core PCE,2.6,2.5,2.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-08-02,08:30,Payrolls,114.0,176.0,118.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-08-02,08:30,Unemployment,4.3,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-08-14,08:30,CPI,2.9,3.0,3.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-08-14,08:30,Core CPI,3.2,3.2,3.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-08-30,08:30,Core PCE,2.6,2.7,2.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-09-06,08:30,Payrolls,142.0,164.0,144.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-09-06,08:30,Unemployment,4.2,4.2,4.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-09-11,08:30,CPI,2.5,2.5,2.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-09-11,08:30,Core CPI,3.2,3.2,3.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-09-19,14:00,Fed decision,5.0,5.25,5.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2024-09-27,08:30,Core PCE,2.7,2.7,2.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-10-04,08:30,Payrolls,254.0,147.0,78.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-10-04,08:30,Unemployment,4.1,4.2,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-10-10,08:30,CPI,2.4,2.3,2.5,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-10-10,08:30,Core CPI,3.3,3.2,3.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-10-30,08:30,GDP,2.8,3.0,3.0,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2024-10-31,08:30,Core PCE,2.7,2.6,2.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-11-01,08:30,Payrolls,12.0,106.0,255.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-11-01,08:30,Unemployment,4.1,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-11-08,14:00,Fed decision,4.75,4.75,5.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2024-11-13,08:30,CPI,2.6,2.6,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-11-13,08:30,Core CPI,3.3,3.3,3.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-11-27,08:30,Core PCE,2.8,2.8,2.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2024-12-06,08:30,Payrolls,227.0,202.0,43.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2024-12-06,08:30,Unemployment,4.2,4.2,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2024-12-11,08:30,CPI,2.7,2.7,2.6,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2024-12-11,08:30,Core CPI,3.3,3.3,3.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2024-12-19,14:00,Fed decision,4.5,4.5,4.75,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2024-12-20,08:30,Core PCE,2.8,2.9,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-01-10,08:30,Payrolls,256.0,164.0,261.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-01-10,08:30,Unemployment,4.1,4.2,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-01-15,08:30,CPI,2.9,2.9,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-01-15,08:30,Core CPI,3.2,3.3,3.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-01-30,08:30,GDP,2.3,2.7,3.1,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2025-01-31,08:30,Core PCE,2.8,2.8,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-02-07,08:30,Payrolls,143.0,169.0,323.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-02-07,08:30,Unemployment,4.0,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-02-12,08:30,CPI,3.0,2.9,2.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-02-12,08:30,Core CPI,3.3,3.1,3.2,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-02-28,08:30,Core PCE,2.6,2.6,2.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-03-07,08:30,Payrolls,151.0,159.0,111.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-03-07,08:30,Unemployment,4.1,4.0,4.0,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-03-12,08:30,CPI,2.8,2.9,3.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-03-12,08:30,Core CPI,3.1,3.2,3.3,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-03-28,08:30,Core PCE,2.8,2.7,2.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-04-04,08:30,Payrolls,228.0,137.0,102.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-04-04,08:30,Unemployment,4.2,4.1,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-04-10,08:30,CPI,2.4,2.5,2.8,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-04-10,08:30,Core CPI,2.8,3.0,3.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-04-30,08:30,Core PCE,2.6,2.6,3.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-04-30,08:30,GDP,-0.3,0.2,2.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2025-05-02,08:30,Payrolls,177.0,138.0,120.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-05-02,08:30,Unemployment,4.2,4.2,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-05-13,08:30,CPI,2.3,2.4,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-05-13,08:30,Core CPI,2.8,2.8,2.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-05-30,08:30,Core PCE,2.5,2.5,2.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-06-06,08:30,Payrolls,139.0,126.0,158.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-06-06,08:30,Unemployment,4.2,4.2,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-06-11,08:30,CPI,2.4,2.5,2.3,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-06-11,08:30,Core CPI,2.8,2.9,2.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-06-27,08:30,Core PCE,2.7,2.6,2.6,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-07-03,08:30,Payrolls,147.0,111.0,19.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-07-03,08:30,Unemployment,4.1,4.3,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-07-15,08:30,CPI,2.7,2.6,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-07-15,08:30,Core CPI,2.9,3.0,2.8,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-07-30,08:30,GDP,3.0,2.5,-0.5,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2025-07-31,08:30,Core PCE,2.8,2.7,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-08-01,08:30,Payrolls,73.0,106.0,-13.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-08-01,08:30,Unemployment,4.2,4.2,4.1,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-08-12,08:30,CPI,2.7,2.8,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-08-12,08:30,Core CPI,3.1,3.0,2.9,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-08-29,08:30,Core PCE,2.9,2.9,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-09-05,08:30,Payrolls,22.0,75.0,79.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-09-05,08:30,Unemployment,4.3,4.3,4.2,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-09-11,08:30,CPI,2.9,2.9,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-09-11,08:30,Core CPI,3.1,3.1,3.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-09-18,14:00,Fed decision,4.25,4.25,4.5,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2025-09-26,08:30,Core PCE,2.9,2.9,2.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-10-24,08:30,CPI,3.0,3.1,2.9,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-10-24,08:30,Core CPI,3.0,3.1,3.1,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-10-30,14:00,Fed decision,4.0,4.0,4.25,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2025-11-20,08:30,Payrolls,119.0,53.0,-4.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-11-20,08:30,Unemployment,4.4,4.3,4.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-12-05,08:30,Core PCE,2.8,2.9,2.9,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2025-12-11,14:00,Fed decision,3.75,3.75,4.0,%,True,https://cn.investing.com/economic-calendar/interest-rate-decision-168,fred-us-macro-open-data@c3e2d4c
+2025-12-16,08:30,Payrolls,64.0,51.0,-105.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2025-12-16,08:30,Unemployment,4.6,4.5,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2025-12-18,08:30,CPI,2.7,3.1,3.0,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2025-12-18,08:30,Core CPI,2.6,3.0,3.0,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2025-12-23,08:30,GDP,4.3,3.3,3.8,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2026-01-09,08:30,Payrolls,50.0,66.0,56.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2026-01-09,08:30,Unemployment,4.4,4.5,4.5,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2026-01-13,08:30,CPI,2.7,2.7,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2026-01-13,08:30,Core CPI,2.6,2.7,2.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2026-01-22,08:30,Core PCE,2.8,2.8,2.7,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2026-02-11,08:30,Payrolls,130.0,66.0,48.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2026-02-11,08:30,Unemployment,4.3,4.4,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2026-02-13,08:30,CPI,2.4,2.5,2.7,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2026-02-13,08:30,Core CPI,2.5,2.5,2.6,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2026-02-20,08:30,Core PCE,3.0,2.9,2.8,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2026-02-20,08:30,GDP,1.4,2.8,4.4,%,False,https://cn.investing.com/economic-calendar/gdp-375,fred-us-macro-open-data@c3e2d4c
+2026-03-06,08:30,Payrolls,-92.0,58.0,126.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2026-03-06,08:30,Unemployment,4.4,4.3,4.3,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2026-03-11,08:30,CPI,2.4,2.4,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2026-03-11,08:30,Core CPI,2.5,2.5,2.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
+2026-03-13,08:30,Core PCE,3.1,3.1,3.0,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2026-04-03,08:30,Payrolls,178.0,65.0,-133.0,K,False,https://cn.investing.com/economic-calendar/nonfarm-payrolls-227,fred-us-macro-open-data@c3e2d4c
+2026-04-03,08:30,Unemployment,4.3,4.4,4.4,%,False,https://cn.investing.com/economic-calendar/unemployment-rate-300,fred-us-macro-open-data@c3e2d4c
+2026-04-09,08:30,Core PCE,3.0,3.0,3.1,%,False,https://cn.investing.com/economic-calendar/core-pce-price-index-905,fred-us-macro-open-data@c3e2d4c
+2026-04-10,08:30,CPI,3.3,3.4,2.4,%,False,https://cn.investing.com/economic-calendar/cpi-733,fred-us-macro-open-data@c3e2d4c
+2026-04-10,08:30,Core CPI,2.6,2.7,2.5,%,False,https://cn.investing.com/economic-calendar/core-cpi-736,fred-us-macro-open-data@c3e2d4c
