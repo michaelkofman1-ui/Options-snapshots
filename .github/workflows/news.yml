@@ -59,4 +59,4 @@ jobs:
         if: steps.news.outcome == 'failure'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python notify.py "⚠️ News-volume run: most GDELT searches failed. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: python notify.py "⚠️ News-volume run failed for most GDELT searches. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
