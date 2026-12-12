@@ -75,8 +75,11 @@ jobs:
           done
           exit 1
 
+      # One failure message a day at most (Dec 12): Cboe has refused every
+      # request since Nov 20, and nine pings a day were burying the trade alerts.
+      # Only the morning check run and manual runs post.
       - name: Alert on Telegram
-        if: steps.snap.outcome == 'failure' || failure()
+        if: (steps.snap.outcome == 'failure' || failure()) && (github.event.schedule == '37 12 * * 2-6' || github.event_name == 'workflow_dispatch')
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python notify.py "⚠️ Option snapshots run had failures. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --fails data/_last_snapshot_run.csv
