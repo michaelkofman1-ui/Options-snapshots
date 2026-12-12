@@ -249,6 +249,44 @@ def fetch_fomc() -> pd.DataFrame:
     return parse_fomc(http_get(FOMC_URL).decode("utf-8", "replace"))
 
 
+# ── Treasury auctions (Fiscal Data API, no key) ─────────────────────────────
+# For the Treasury auction-cycle idea (omhf ideas/cards/treasury-auction-cycle).
+# Kept out of combine_events on purpose: auctions are not catalysts for the
+# news-failure setups until a test says so.
+AUCTIONS_URL = ("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/"
+                "auctions_query")
+AUCTION_TERMS = ["2-Year", "5-Year", "7-Year", "10-Year", "20-Year", "30-Year",
+                 "9-Year 10-Month", "29-Year 10-Month", "29-Year 11-Month", "19-Year 10-Month"]
+
+
+def fetch_auctions(since: str = "2006-01-01") -> pd.DataFrame:
+    """Note and bond auctions (TIPS and FRNs left out): one row per auction,
+    with its original term and whether it was a reopening."""
+    import json as _json
+    import urllib.parse as up
+    from feeds import http_get
+    rows, page = [], 1
+    while True:
+        q = {"fields": "auction_date,security_type,security_term,original_security_term,reopening,"
+                       "inflation_index_security,floating_rate,cusip,offering_amt",
+             "filter": f"auction_date:gte:{since},security_type:in:(Note,Bond)",
+             "sort": "auction_date", "page[size]": "1000", "page[number]": str(page)}
+        js = _json.loads(http_get(AUCTIONS_URL + "?" + up.urlencode(q, safe=":,()")))
+        rows += js.get("data", [])
+        if page >= int(js.get("meta", {}).get("total-pages", 1)):
+            break
+        page += 1
+    d = pd.DataFrame(rows)
+    if d.empty:
+        return pd.DataFrame(columns=["date", "term", "security_term", "reopening", "cusip", "offering_amt"])
+    d = d[(d["inflation_index_security"] != "Yes") & (d["floating_rate"] != "Yes")]
+    term = d["original_security_term"].where(d["original_security_term"].notna() & (d["original_security_term"] != "null"),
+                                             d["security_term"])
+    out = pd.DataFrame({"date": d["auction_date"].str[:10], "term": term, "security_term": d["security_term"],
+                        "reopening": d["reopening"], "cusip": d["cusip"], "offering_amt": d["offering_amt"]})
+    return out.drop_duplicates(["date", "term"]).sort_values(["date", "term"]).reset_index(drop=True)
+
+
 # ── earnings ───────────────────────────────────────────────────────────────
 def fetch_earnings(tickers: list[str]) -> pd.DataFrame:
     import yfinance as yf

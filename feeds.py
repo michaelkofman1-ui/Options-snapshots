@@ -441,7 +441,8 @@ def run_events(rec: Recorder, now: datetime) -> None:
     ev = EXT / "events"
     today = now.astimezone(NY).date().isoformat()
     jobs = [("events/fomc", M.fetch_fomc, "fomc.csv", ["date"]),
-            ("events/earnings", lambda: M.fetch_earnings(M.EARNINGS), "earnings.csv", ["symbol", "date"])]
+            ("events/earnings", lambda: M.fetch_earnings(M.EARNINGS), "earnings.csv", ["symbol", "date"]),
+            ("events/auctions", M.fetch_auctions, "auctions.csv", ["date", "term"])]
     if os.environ.get("FRED_API_KEY", "").strip():
         jobs.insert(0, ("events/macro", M.fetch_macro, "macro.csv", ["date", "event"]))
     else:
