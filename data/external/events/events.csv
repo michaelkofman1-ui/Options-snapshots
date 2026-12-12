@@ -8541,6 +8541,7 @@ date,time_et,event,symbol,detail,scheduled
 2027-02-03,16:00,Earnings,GOOGL,after close,True
 2027-02-04,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),True
 2027-02-04,16:00,Earnings,AMZN,after close,True
+2027-02-10,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),True
 2027-02-24,16:00,Earnings,NVDA,after close,True
 2027-03-03,16:00,Earnings,AVGO,after close,True
 2027-03-17,14:00,FOMC,,"scheduled, with projections (SEP)",True
