@@ -18,6 +18,7 @@ article GDELT monitored that day, for normalising.)
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 import urllib.parse
@@ -28,13 +29,16 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from feeds import Recorder, Refused, http_get, merge_store  # noqa: E402
+from feeds import UA, Recorder, Refused, merge_store  # noqa: E402
+import urllib.error  # noqa: E402
+import urllib.request  # noqa: E402
 
 OUT = ROOT / "data" / "external" / "news" / "gdelt_daily.csv"
 API = "https://api.gdeltproject.org/api/v2/doc/doc"
 START = date(2017, 1, 1)
 LIST_VERSION = 1
-PAUSE_S = 6.0                 # GDELT asks for at most one request every 5 seconds
+PAUSE_S = 8.0                 # GDELT asks for at most one request every 5 seconds; it throttles shared runners harder
+CHUNK_DAYS = 360              # split in two when GDELT answers a long span at coarser than daily
 RUN_BUDGET_S = 35 * 60
 RECENT_DAYS = 10
 
@@ -81,6 +85,25 @@ def query(market: str, search: str) -> str:
     return q + " sourcelang:english"
 
 
+def get(url: str) -> bytes:
+    """GET with long waits on 429 (GDELT's throttle), short ones otherwise."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    last = None
+    for i, wait in enumerate((20, 45, 90, 0)):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            last = type(e).__name__ + (f" {e.code}" if hasattr(e, "code") else "")
+            if wait:
+                time.sleep(wait if getattr(e, "code", None) == 429 else 5)
+    raise RuntimeError(f"GET failed after 4 tries ({last})")
+
+
+class NotDaily(Exception):
+    pass
+
+
 def parse(raw: bytes) -> pd.DataFrame:
     """timelinevolraw JSON -> date, articles, all_articles (summed to UTC days)."""
     j = json.loads(raw.decode("utf-8", "replace") or "{}")
@@ -98,15 +121,20 @@ def fetch(market: str, search: str, a: date, b: date) -> pd.DataFrame:
     params = {"query": query(market, search), "mode": "timelinevolraw", "format": "json",
               "startdatetime": a.strftime("%Y%m%d000000"), "enddatetime": b.strftime("%Y%m%d235959"),
               "timelinesmooth": "0"}
-    raw = http_get(API + "?" + urllib.parse.urlencode(params), timeout=90)
+    raw = get(API + "?" + urllib.parse.urlencode(params))
     if raw.lstrip()[:1] != b"{":
         raise RuntimeError("GDELT did not return JSON: " + raw[:120].decode("utf-8", "replace").strip())
     df = parse(raw)
+    span = (b - a).days + 1
+    if df.empty:          # valid answer, no matching articles: record zeros so the span counts as held
+        df = pd.DataFrame({"date": pd.date_range(a, b).strftime("%Y-%m-%d"), "articles": 0, "all_articles": 0})
+    elif span > 3 and len(df) < 0.8 * span:
+        raise NotDaily(f"{len(df)} points for {span} days")
     df["market"], df["search"], df["list_version"] = market, search, LIST_VERSION
     return df[["date", "market", "search", "list_version", "articles", "all_articles"]]
 
 
-def chunks(a: date, b: date, days: int = 180):
+def chunks(a: date, b: date, days: int = CHUNK_DAYS):
     while a <= b:
         e = min(b, a + timedelta(days=days - 1))
         yield a, e
@@ -126,9 +154,10 @@ def main(argv=None) -> int:
     today = datetime.now(timezone.utc).date()
     have = held()
     jobs = []
-    for m in MARKETS:
-        for s in ("all", "up", "down"):
-            jobs.append((m, s, today - timedelta(days=RECENT_DAYS), today, True))
+    if os.environ.get("NEWS_RECENT", "1") != "0":      # the daily run refreshes the last 10 days; backfill runs skip it
+        for m in MARKETS:
+            for s in ("all", "up", "down"):
+                jobs.append((m, s, today - timedelta(days=RECENT_DAYS), today, True))
     for a, b in chunks(START, today - timedelta(days=RECENT_DAYS + 1)):
         for m in MARKETS:
             for s in ("all", "up", "down"):
@@ -142,12 +171,17 @@ def main(argv=None) -> int:
         t = time.monotonic()
         name = f"gdelt {m} {s} {a:%Y-%m}"
         try:
-            df = fetch(m, s, a, b)
-            if df.empty:
-                rec.add(name, "warn", "no rows", time.monotonic() - t)
-            else:
-                st, msg = merge_store(OUT, df, ["date", "market", "search", "list_version"], revises=True, partial=True)
-                rec.add(name, st, msg, time.monotonic() - t)
+            try:
+                parts = [fetch(m, s, a, b)]
+            except NotDaily:
+                mid = a + timedelta(days=(b - a).days // 2)
+                time.sleep(PAUSE_S)
+                parts = [fetch(m, s, a, mid)]
+                time.sleep(PAUSE_S)
+                parts.append(fetch(m, s, mid + timedelta(days=1), b))
+            df = pd.concat(parts, ignore_index=True)
+            st, msg = merge_store(OUT, df, ["date", "market", "search", "list_version"], revises=True, partial=True)
+            rec.add(name, st, msg, time.monotonic() - t)
         except Refused as e:
             rec.add(name, "warn", str(e), time.monotonic() - t)
         except Exception as e:  # noqa: BLE001
