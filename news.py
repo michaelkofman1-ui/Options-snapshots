@@ -37,7 +37,7 @@ OUT = ROOT / "data" / "external" / "news" / "gdelt_daily.csv"
 API = "https://api.gdeltproject.org/api/v2/doc/doc"
 START = date(2017, 1, 1)
 LIST_VERSION = 1
-PAUSE_S = 8.0                 # GDELT asks for at most one request every 5 seconds; it throttles shared runners harder
+PAUSE_S = 30.0                # GDELT asks for one request per 5 s, but throttles GitHub's shared runners far harder
 CHUNK_DAYS = 360              # split in two when GDELT answers a long span at coarser than daily
 RUN_BUDGET_S = 35 * 60
 RECENT_DAYS = 10
@@ -89,7 +89,7 @@ def get(url: str) -> bytes:
     """GET with long waits on 429 (GDELT's throttle), short ones otherwise."""
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     last = None
-    for i, wait in enumerate((20, 45, 90, 0)):
+    for i, wait in enumerate((60, 0)):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return r.read()
@@ -97,7 +97,13 @@ def get(url: str) -> bytes:
             last = type(e).__name__ + (f" {e.code}" if hasattr(e, "code") else "")
             if wait:
                 time.sleep(wait if getattr(e, "code", None) == 429 else 5)
-    raise RuntimeError(f"GET failed after 4 tries ({last})")
+    if last and last.endswith("429"):
+        raise Throttled("GDELT throttled this runner (429)")
+    raise RuntimeError(f"GET failed after 2 tries ({last})")
+
+
+class Throttled(Exception):
+    pass
 
 
 class NotDaily(Exception):
@@ -141,6 +147,17 @@ def chunks(a: date, b: date, days: int = CHUNK_DAYS):
         a = e + timedelta(days=1)
 
 
+def crowded_now(hi: float = 90.0, lo: float = 10.0) -> list[str]:
+    """Markets whose latest COT index is at an extreme: the only ones a live
+    news failure can come from (Michael, Dec 13)."""
+    p = ROOT / "data" / "derived" / "crowding" / "history.csv"
+    if not p.exists():
+        return list(MARKETS)
+    h = pd.read_csv(p, usecols=["symbol", "report_date", "primary_index"], dtype={"report_date": str})
+    last = h.sort_values("report_date").groupby("symbol").tail(1).set_index("symbol")["primary_index"]
+    return [m for m in MARKETS if m in last and (last[m] >= hi or last[m] <= lo)]
+
+
 def held() -> set[tuple]:
     if not OUT.exists():
         return set()
@@ -154,8 +171,8 @@ def main(argv=None) -> int:
     today = datetime.now(timezone.utc).date()
     have = held()
     jobs = []
-    if os.environ.get("NEWS_RECENT", "1") != "0":      # the daily run refreshes the last 10 days; backfill runs skip it
-        for m in MARKETS:
+    if os.environ.get("NEWS_RECENT", "1") != "0":      # the daily run refreshes the last 10 days, crowded markets only
+        for m in crowded_now():
             for s in ("all", "up", "down"):
                 jobs.append((m, s, today - timedelta(days=RECENT_DAYS), today, True))
     for a, b in chunks(START, today - timedelta(days=RECENT_DAYS + 1)):
@@ -164,6 +181,7 @@ def main(argv=None) -> int:
                 if (m, s, a.strftime("%Y-%m")) not in have or (m, s, b.strftime("%Y-%m")) not in have:
                     jobs.append((m, s, a, b, False))
     print(f"{len(jobs)} searches to run", flush=True)
+    throttled = 0
     for m, s, a, b, recent in jobs:
         if time.monotonic() - t0 > RUN_BUDGET_S:
             rec.add("gdelt budget", "ok", "time budget reached; the next run continues the backfill", 0)
@@ -182,13 +200,19 @@ def main(argv=None) -> int:
             df = pd.concat(parts, ignore_index=True)
             st, msg = merge_store(OUT, df, ["date", "market", "search", "list_version"], revises=True, partial=True)
             rec.add(name, st, msg, time.monotonic() - t)
+        except Throttled as e:
+            rec.add(name, "warn", str(e), time.monotonic() - t)
+            throttled += 1
         except Refused as e:
             rec.add(name, "warn", str(e), time.monotonic() - t)
         except Exception as e:  # noqa: BLE001
             rec.add(name, "FAIL", f"{type(e).__name__}: {e}"[:200], time.monotonic() - t)
         time.sleep(PAUSE_S)
     fails = sum(r[1] == "FAIL" for r in rec.rows)
-    return 1 if fails and fails * 2 >= len(rec.rows) else 0     # GDELT throttles now and then; fail only when most searches fail
+    print(f"{throttled} searches throttled (429), {fails} failed otherwise", flush=True)
+    # Throttling is GDELT's choice and the backfill simply resumes next run, so it
+    # never alerts; other failures (bad answers, code errors) do when they dominate.
+    return 1 if fails and fails * 2 >= len(rec.rows) else 0
 
 
 if __name__ == "__main__":

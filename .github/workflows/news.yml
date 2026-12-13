@@ -1,18 +1,12 @@
 name: news-volume
 
-# GDELT daily news counts per market (news.py). 10:40 UTC daily refreshes the
-# last 10 days; the two-hourly runs only continue the 2017-on backfill (35
-# minutes each) and stop doing anything once it is complete.
+# GDELT daily news counts per market (news.py). 10:40 UTC daily: refreshes the
+# last 10 days for crowded markets, then continues the 2017-on backfill within
+# a 35-minute budget. One run a day: GDELT throttles GitHub's runners hard.
 on:
   schedule:
     - cron: "40 10 * * *"
-    - cron: "10 */2 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - news.py
-      - .github/workflows/news.yml
 
 permissions:
   contents: write
@@ -39,8 +33,6 @@ jobs:
         id: news
         continue-on-error: true
         timeout-minutes: 40
-        env:
-          NEWS_RECENT: ${{ github.event.schedule == '10 */2 * * *' && '0' || '1' }}
         run: python news.py
 
       - name: Commit new data
