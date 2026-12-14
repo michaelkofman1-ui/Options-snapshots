@@ -55,6 +55,24 @@ BARS = [
     # vol-of-vol and Nasdaq vol for the VVIX fear fade (Dec 12, 2026: Cboe's
     # delayed-quote API has refused us since Nov 20; Yahoo daily closes instead)
     "^VVIX", "^VXN",
+    # sector, industry and theme ETFs for the hidden bull market setup (omhf
+    # playbook/hidden-bull-market.yaml, Dec 14, 2026). The universe and each
+    # ETF's parent sector live in omhf scanner/hidden_bull.py; XLK, XLE, XLF,
+    # SMH and SOXX are listed above.
+    "XLV", "XLI", "XLY", "XLP", "XLU", "XLB", "XLC", "IYR",
+    "XSD", "IGV", "XSW", "SKYY", "HACK", "CIBR", "BUG", "FDN", "AIQ", "BOTZ", "ROBO",
+    "QTUM", "WCLD", "BLOK",
+    "XBI", "IBB", "BBH", "FBT", "ARKG", "WDNA", "GNOM", "XPH", "IHE", "PJP", "IHI",
+    "XHE", "IHF", "XHS",
+    "KRE", "KBE", "KIE", "IAI", "FINX", "IPAY",
+    "XOP", "OIH", "XES", "IEO", "URA", "URNM",
+    "ITA", "XAR", "PPA", "IYT", "XTN", "JETS", "PAVE", "UFO", "GRID",
+    "XME", "PICK", "GDX", "GDXJ", "SIL", "COPX", "LIT", "REMX", "SLX", "WOOD", "MOO",
+    "XRT", "ITB", "XHB", "PEJ", "BJK", "IBUY", "DRIV",
+    "PBJ",
+    "NLR", "TAN", "ICLN", "PBW", "QCLN", "FAN", "PHO",
+    "SRVR", "REZ",
+    "SOCL", "ESPO",
 ]
 EARNINGS = ["NVDA", "MSFT", "GOOGL", "AMZN", "META", "AAPL", "AVGO", "TSLA", "AMD",
             "TSM", "ORCL", "PLTR"]
