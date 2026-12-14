@@ -68,7 +68,7 @@ BARS = [
     "XOP", "OIH", "XES", "IEO", "URA", "URNM",
     "ITA", "XAR", "PPA", "IYT", "XTN", "JETS", "PAVE", "UFO", "GRID",
     "XME", "PICK", "GDX", "GDXJ", "SIL", "COPX", "LIT", "REMX", "SLX", "WOOD", "MOO",
-    "XRT", "ITB", "XHB", "PEJ", "BJK", "IBUY", "DRIV",
+    "XRT", "ITB", "XHB", "PEJ", "IBUY", "DRIV",   # BJK: Yahoo has no data (Dec 14, 2026)
     "PBJ",
     "NLR", "TAN", "ICLN", "PBW", "QCLN", "FAN", "PHO",
     "SRVR", "REZ",
