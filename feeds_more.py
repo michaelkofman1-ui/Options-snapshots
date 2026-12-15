@@ -65,6 +65,7 @@ BARS = [
     "XBI", "IBB", "BBH", "FBT", "ARKG", "WDNA", "GNOM", "XPH", "IHE", "PJP", "IHI",
     "XHE", "IHF", "XHS",
     "KRE", "KBE", "KIE", "IAI", "FINX", "IPAY",
+    "KBWP",   # property and casualty carriers only, for omhf's insurers hypothesis card (Dec 15, 2026)
     "XOP", "OIH", "XES", "IEO", "URA", "URNM",
     "ITA", "XAR", "PPA", "IYT", "XTN", "JETS", "PAVE", "UFO", "GRID",
     "XME", "PICK", "GDX", "GDXJ", "SIL", "COPX", "LIT", "REMX", "SLX", "WOOD", "MOO",
