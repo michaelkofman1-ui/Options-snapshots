@@ -8508,8 +8508,8 @@ date,time_et,event,symbol,detail,scheduled
 2026-12-10,12:00,WASDE,,World Agricultural Supply and Demand Estimates,False
 2026-12-14,16:00,Earnings,ORCL,"after close, surprise +8.0%",False
 2026-12-15,08:30,PPI,,Producer Price Index,False
-2026-12-16,08:30,Retail sales,,Advance Monthly Sales for Retail and Food Services,True
-2026-12-16,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),True
+2026-12-16,08:30,Retail sales,,Advance Monthly Sales for Retail and Food Services,False
+2026-12-16,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),False
 2026-12-17,08:30,Jobless claims,,Unemployment Insurance Weekly Claims Report,True
 2026-12-17,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),True
 2026-12-23,08:30,GDP,,Gross Domestic Product,True
