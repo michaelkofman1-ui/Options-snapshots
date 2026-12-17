@@ -1254,3 +1254,5 @@ date,time_et,event,detail,basis
 2026-11-05,07:00,BoE,BoE Bank Rate decision,publisher
 2026-12-08,overnight,RBA,"RBA board decision (Sydney afternoon, the US night before)",publisher
 2026-12-10,03:30,SNB,SNB monetary policy assessment,publisher
+2026-12-17,07:00,BoE,BoE Bank Rate decision,publisher
+2026-12-17,08:15,ECB,ECB monetary policy decision,publisher
