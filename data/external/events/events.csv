@@ -8514,6 +8514,7 @@ date,time_et,event,symbol,detail,scheduled
 2026-12-17,08:15,ECB,,ECB monetary policy decision,False
 2026-12-17,08:30,Jobless claims,,Unemployment Insurance Weekly Claims Report,False
 2026-12-17,10:30,EIA gas storage,,Weekly Natural Gas Storage Report (standard schedule),False
+2026-12-17,14:00,Banxico,,Banxico monetary policy announcement,False
 2026-12-23,08:30,GDP,,Gross Domestic Product,True
 2026-12-23,08:30,PCE / personal income,,Personal Income and Outlays,True
 2026-12-23,10:30,EIA petroleum,,Weekly Petroleum Status Report (standard schedule),True
