@@ -51473,6 +51473,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-10,CC,all,1,10,4979
 2026-12-10,CC,down,1,0,0
 2026-12-10,CC,up,1,1,4979
+2026-12-10,CT,down,1,0,0
 2026-12-10,ETH,all,1,1,4979
 2026-12-10,ETH,down,1,0,4979
 2026-12-10,ETH,up,1,0,0
@@ -51484,6 +51485,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-10,NG,up,1,0,0
 2026-12-10,ZS,down,1,0,0
 2026-12-11,CC,down,1,0,0
+2026-12-11,CT,down,1,0,0
 2026-12-11,ETH,up,1,0,0
 2026-12-11,NG,down,1,0,0
 2026-12-11,NG,up,1,0,0
@@ -51494,6 +51496,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-12,CC,all,1,2,1545
 2026-12-12,CC,down,1,0,0
 2026-12-12,CC,up,1,0,1545
+2026-12-12,CT,down,1,0,0
 2026-12-12,ETH,all,1,0,1545
 2026-12-12,ETH,down,1,0,1545
 2026-12-12,ETH,up,1,0,0
@@ -51510,6 +51513,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-13,CC,all,1,4,3494
 2026-12-13,CC,down,1,0,0
 2026-12-13,CC,up,1,0,3494
+2026-12-13,CT,down,1,0,0
 2026-12-13,ETH,all,1,0,3494
 2026-12-13,ETH,down,1,0,3494
 2026-12-13,ETH,up,1,0,0
@@ -51526,6 +51530,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-14,CC,all,1,1,2812
 2026-12-14,CC,down,1,0,0
 2026-12-14,CC,up,1,0,2812
+2026-12-14,CT,down,1,0,0
 2026-12-14,ETH,all,1,0,2812
 2026-12-14,ETH,down,1,0,2812
 2026-12-14,ETH,up,1,0,0
@@ -51541,6 +51546,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-15,CC,all,1,2,3080
 2026-12-15,CC,down,1,0,0
 2026-12-15,CC,up,1,0,3080
+2026-12-15,CT,down,1,0,0
 2026-12-15,ETH,all,1,0,2625
 2026-12-15,ETH,down,1,0,2625
 2026-12-15,ETH,up,1,0,0
@@ -51555,7 +51561,8 @@ date,market,search,list_version,articles,all_articles
 2026-12-16,BTC,up,1,1,8983
 2026-12-16,CC,all,1,8,8983
 2026-12-16,CC,down,1,0,0
-2026-12-16,CC,up,1,0,5864
+2026-12-16,CC,up,1,0,0
+2026-12-16,CT,down,1,0,0
 2026-12-16,ETH,up,1,0,0
 2026-12-16,KC,down,1,0,5864
 2026-12-16,KC,up,1,0,8983
@@ -51565,12 +51572,20 @@ date,market,search,list_version,articles,all_articles
 2026-12-17,BTC,up,1,1,4068
 2026-12-17,CC,all,1,2,4068
 2026-12-17,CC,down,1,0,0
+2026-12-17,CC,up,1,0,0
+2026-12-17,CT,down,1,0,0
 2026-12-17,ETH,up,1,0,0
 2026-12-17,KC,up,1,1,4068
 2026-12-17,NG,all,1,6,4068
 2026-12-17,NG,up,1,0,0
 2026-12-18,CC,down,1,0,0
+2026-12-18,CC,up,1,0,0
+2026-12-18,CT,down,1,0,0
 2026-12-19,BTC,up,1,0,2007
 2026-12-19,CC,all,1,2,2007
+2026-12-19,CC,up,1,0,0
+2026-12-19,CT,down,1,0,0
 2026-12-19,KC,up,1,0,2007
 2026-12-19,NG,all,1,4,2007
+2026-12-20,CC,up,1,0,0
+2026-12-20,CT,down,1,0,0
