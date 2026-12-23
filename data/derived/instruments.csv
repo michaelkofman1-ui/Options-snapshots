@@ -1,42 +1,42 @@
 symbol,rh_future,rh_status,micro_multiplier,atr14,stop_usd_per_micro,min_book_usd,nano,nano_multiplier,stop_usd_per_nano,min_book_nano_usd,etf,etf_chain,note
-ES,MES,confirmed,5.0,146.464,1465.0,293000.0,NES,0.5,146.0,29000.0,SPY,weekly,
-NQ,MNQ,confirmed,2.0,761.505,3046.0,609000.0,NNQ,0.2,305.0,61000.0,QQQ,weekly,
-RTY,M2K,confirmed,5.0,50.6529,507.0,101000.0,N2K,0.5,51.0,10000.0,IWM,weekly,
-YM,MYM,confirmed,0.5,864.5,864.0,173000.0,NDOW,0.05,86.0,17000.0,DIA,weekly,
+ES,MES,confirmed,5.0,143.429,1434.0,287000.0,NES,0.5,143.0,29000.0,SPY,weekly,
+NQ,MNQ,confirmed,2.0,757.273,3029.0,606000.0,NNQ,0.2,303.0,61000.0,QQQ,weekly,
+RTY,M2K,confirmed,5.0,49.2886,493.0,99000.0,N2K,0.5,49.0,10000.0,IWM,weekly,
+YM,MYM,confirmed,0.5,816.929,817.0,163000.0,NDOW,0.05,82.0,16000.0,DIA,weekly,
 VX,,none,,3.35857,,,,,,,VIX,index,VIX index options (and VIXW weeklies); no shares
-ZT,,none,,0.111049,,,,,,,SHY,monthly,
-ZF,,none,,0.276786,,,,,,,IEI,monthly,
-ZN,,none,,0.433036,,,,,,,IEF,weekly,
-TN,,none,,0.453125,,,,,,,IEF,weekly,
-ZB,,none,,0.723214,,,,,,,TLT,weekly,
-UB,,none,,0.819196,,,,,,,TLT,weekly,
-6E,M6E,confirmed,12500.0,0.00695716,174.0,35000.0,,,,,FXE,monthly,
-6J,MJY,confirmed,1250000.0,3.27501e-05,82.0,16000.0,,,,,FXY,monthly,
-6B,M6B,confirmed,6250.0,0.00705,88.0,18000.0,,,,,FXB,monthly,
-6A,M6A,confirmed,10000.0,0.00545715,109.0,22000.0,,,,,FXA,monthly,
-6C,MCD,confirmed,10000.0,0.00355357,71.0,14000.0,,,,,FXC,monthly,
-6S,MSF,confirmed,12500.0,0.00937858,234.0,47000.0,,,,,FXF,monthly,
-6M,,none,,0.000470714,,,,,,,,none,"no micro, no ETF: watch-only"
-DX,,none,,0.597643,,,,,,,UUP,monthly,
-BTC,MBT,confirmed,0.1,2311.43,462.0,92000.0,,,,,IBIT,weekly,
-ETH,MET,confirmed,0.1,121.107,24.0,5000.0,,,,,ETHA,weekly,
-CL,MCL,confirmed,100.0,2.74214,548.0,110000.0,,,,,USO,weekly,roll drag on multi-week holds
-NG,MNG,confirmed,1000.0,0.208143,416.0,83000.0,,,,,UNG,weekly,heavy roll drag on multi-week holds
-RB,,none,,0.0709643,,,,,,,UGA,monthly,roll drag
-HO,,none,,0.120293,,,,,,,,none,no ETF: watch-only
-GC,MGC,confirmed,10.0,106.75,2135.0,427000.0,,,,,GLD,weekly,
-SI,SIL,confirmed,1000.0,1.73793,3476.0,695000.0,,,,,SLV,weekly,
-HG,MHG,confirmed,2500.0,0.1145,572.0,114000.0,,,,,CPER,monthly,
-PL,,none,,27.6928,,,,,,,PPLT,monthly,
-ZC,,none,,8.28571,,,,,,,CORN,monthly,roll drag
-ZS,,none,,17.7679,,,,,,,SOYB,monthly,roll drag
-ZW,,none,,10.0893,,,,,,,WEAT,monthly,roll drag
-KE,,none,,9.19643,,,,,,,WEAT,monthly,"WEAT tracks Chicago wheat, not KC: loose proxy"
-ZL,,none,,1.23143,,,,,,,,none,no ETF: watch-only
-ZM,,none,,,,,,,,,,none,no ETF: watch-only
-KC,,none,,3.58214,,,,,,,,none,no listed coffee ETF: watch-only
-SB,,none,,0.483572,,,,,,,CANE,monthly,roll drag
+ZT,,none,,0.0929129,,,,,,,SHY,monthly,
+ZF,,none,,0.248884,,,,,,,IEI,monthly,
+ZN,,none,,0.388393,,,,,,,IEF,weekly,
+TN,,none,,0.392857,,,,,,,IEF,weekly,
+ZB,,none,,0.665179,,,,,,,TLT,weekly,
+UB,,none,,0.709821,,,,,,,TLT,weekly,
+6E,M6E,confirmed,12500.0,0.00681786,170.0,34000.0,,,,,FXE,monthly,
+6J,MJY,confirmed,1250000.0,2.86429e-05,72.0,14000.0,,,,,FXY,monthly,
+6B,M6B,confirmed,6250.0,0.00686428,86.0,17000.0,,,,,FXB,monthly,
+6A,M6A,confirmed,10000.0,0.00500715,100.0,20000.0,,,,,FXA,monthly,
+6C,MCD,confirmed,10000.0,0.00332501,67.0,13000.0,,,,,FXC,monthly,
+6S,MSF,confirmed,12500.0,0.00884644,221.0,44000.0,,,,,FXF,monthly,
+6M,,none,,0.000410714,,,,,,,,none,"no micro, no ETF: watch-only"
+DX,,none,,0.594643,,,,,,,UUP,monthly,
+BTC,MBT,confirmed,0.1,2144.29,429.0,86000.0,,,,,IBIT,weekly,
+ETH,MET,confirmed,0.1,115.857,23.0,5000.0,,,,,ETHA,weekly,
+CL,MCL,confirmed,100.0,2.72786,546.0,109000.0,,,,,USO,weekly,roll drag on multi-week holds
+NG,MNG,confirmed,1000.0,0.197357,395.0,79000.0,,,,,UNG,weekly,heavy roll drag on multi-week holds
+RB,,none,,0.0696357,,,,,,,UGA,monthly,roll drag
+HO,,none,,0.1142,,,,,,,,none,no ETF: watch-only
+GC,MGC,confirmed,10.0,95.4072,1908.0,382000.0,,,,,GLD,weekly,
+SI,SIL,confirmed,1000.0,1.46643,2933.0,587000.0,,,,,SLV,weekly,
+HG,MHG,confirmed,2500.0,0.107893,539.0,108000.0,,,,,CPER,monthly,
+PL,,none,,23.8857,,,,,,,PPLT,monthly,
+ZC,,none,,8.125,,,,,,,CORN,monthly,roll drag
+ZS,,none,,18.0714,,,,,,,SOYB,monthly,roll drag
+ZW,,none,,11.0179,,,,,,,WEAT,monthly,roll drag
+KE,,none,,10.0536,,,,,,,WEAT,monthly,"WEAT tracks Chicago wheat, not KC: loose proxy"
+ZL,,none,,1.24571,,,,,,,,none,no ETF: watch-only
+ZM,,none,,7.65714,,,,,,,,none,no ETF: watch-only
+KC,,none,,4.2,,,,,,,,none,no listed coffee ETF: watch-only
+SB,,none,,0.465,,,,,,,CANE,monthly,roll drag
 CC,,none,,,,,,,,,,none,no listed cocoa ETF: watch-only
-CT,,none,,1.82643,,,,,,,,none,no listed cotton ETF: watch-only
-LE,,none,,3.29107,,,,,,,,none,no ETF
-HE,,none,,1.43929,,,,,,,,none,no ETF
+CT,,none,,1.91071,,,,,,,,none,no listed cotton ETF: watch-only
+LE,,none,,2.8,,,,,,,,none,no ETF
+HE,,none,,1.40536,,,,,,,,none,no ETF
