@@ -113,10 +113,13 @@ positioning is. Output goes to `data/derived/crowding/history.csv` (every market
 every report since 2006) and `latest.csv`, and a summary goes to Telegram once
 per new report.
 
-- **COT index:** where net positioning sits in its 3-year (156-report) range,
+- **COT index:** where net positioning sits in its trailing 3-year range
+  (counted in days, because CFTC went twice weekly with the Dec 14, 2026 report),
   0 to 100. Crowded long means 90 or higher; crowded short means 10 or lower.
 - **Primary group:** leveraged funds for financials, managed money for
-  commodities. Large speculators (legacy) are shown alongside.
+  commodities, large speculators (legacy) for Bitcoin and Ether, whose leveraged funds
+  are structurally short through the basis trade. Large speculators are shown
+  alongside for the rest.
 - **Price context:** 4-week range and distance from the 20- and 50-day averages
   in ATRs, from Yahoo's continuous futures (Sierra replaces this later). A
   crowded market whose price has crossed its 20-day against the crowd is flagged.

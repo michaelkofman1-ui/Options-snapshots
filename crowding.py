@@ -14,12 +14,19 @@ Then sends a Telegram summary of the crowded markets once per new report.
 
 Definitions (per market, per trader group):
   net        = long - short
-  COT index  = (net - min) / (max - min) * 100 over the trailing 156 reports
-               (3 years), using only reports up to and including that one
+  COT index  = (net - min) / (max - min) * 100 over the trailing 3 years,
+               using only reports up to and including that one. The window is
+               counted in days, not reports: CFTC went from weekly to twice
+               weekly with the Dec 14, 2026 report.
   z          = (net - mean) / std over the same window
+  wow_change = net minus the latest report at least 6 days older
   crowded    = primary group's COT index >= 90 (long) or <= 10 (short)
 Primary group: leveraged funds (TFF) for financials, managed money
-(disaggregated) for commodities. Legacy large speculators are shown for all.
+(disaggregated) for commodities, legacy large speculators for Bitcoin and
+Ether (their leveraged funds are structurally net short through the basis trade,
+so their index can read "crowded long" while they are short; Michael, Dec 22 and
+23, 2026).
+Legacy large speculators are shown for all.
 
 Lesson from the QQQ/IWM study: crowding alone was weak. This is context;
 a price failure against the crowd is the trigger.
@@ -48,8 +55,16 @@ ROOT = Path(__file__).resolve().parent
 COT = ROOT / "data" / "external" / "cot"
 OUT = ROOT / "data" / "derived" / "crowding"
 NY = ZoneInfo("America/New_York")
-LOOKBACK = 156
-MIN_HISTORY = 52       # fewer reports than this -> index not reported
+# The 3-year window in days: (report date - 1089, report date]. For weekly
+# reports that is exactly the 156 reports used before (the oldest is 1,085 days
+# back, the next 1,092; the cut sits between them so a holiday-shifted report
+# date never adds or drops one). Only markets with gaps differ: Russell 2000
+# (not on file 2008-2017) and VIX futures (2007-2009) no longer reach back past 3 years.
+WINDOW_DAYS = 1089
+# Less than a year behind a report -> index not reported: 52 reports AND 51
+# weeks of span (less 3 days for holiday shifts). Weekly data: just the 52.
+MIN_HISTORY, MIN_SPAN_DAYS = 52, 354
+WEEK_DAYS = 6          # "a week earlier" = the latest report at least this much older
 CROWDED_HI, CROWDED_LO = 90, 10
 
 # symbol, name, sector, CFTC code, Yahoo symbol for price context
@@ -97,6 +112,8 @@ UNIVERSE = [
     ("HE", "Lean hogs", "livestock", "054642", "HE=F"),
 ]
 FINANCIAL = {"equity", "rates", "fx", "crypto"}
+PRIMARY_OVERRIDE = {"BTC": "spec", "ETH": "spec"}     # judged by large speculators, all history
+GROUP_LABEL = {"levfund": "lev funds", "mm": "money mgrs", "spec": "large specs"}
 
 # group -> (report, long column, short column)
 GROUPS = {
@@ -134,20 +151,26 @@ def release_times() -> pd.Series:
 
 # ── math ───────────────────────────────────────────────────────────────────
 def group_metrics(df: pd.DataFrame, long_col: str, short_col: str) -> pd.DataFrame:
-    """df: one market's rows for one report, sorted by report_date."""
-    net = df[long_col] - df[short_col]
-    oi = df["open_interest_all"]
-    roll = net.rolling(LOOKBACK, min_periods=MIN_HISTORY)
+    """df: one market's rows for one report, sorted by report_date (unique)."""
+    dates = pd.DatetimeIndex(pd.to_datetime(df["report_date"]))
+    net = pd.Series((df[long_col] - df[short_col]).to_numpy(float), index=dates)
+    oi = pd.Series(df["open_interest_all"].to_numpy(float), index=dates)
+    roll = net.rolling(f"{WINDOW_DAYS}D", min_periods=MIN_HISTORY)
+    day = pd.Series((dates - pd.Timestamp("2000-01-01")).days.astype(float), index=dates)
+    span = day - day.where(net.notna()).rolling(f"{WINDOW_DAYS}D", min_periods=1).min()
+    enough = span >= MIN_SPAN_DAYS
     lo, hi = roll.min(), roll.max()
     rng = (hi - lo).replace(0, np.nan)
+    back = dates.searchsorted(dates - pd.Timedelta(days=WEEK_DAYS), side="right") - 1
     out = pd.DataFrame({
         "net": net,
-        "cot_index": ((net - lo) / rng * 100).round(1),
-        "z": ((net - roll.mean()) / roll.std().replace(0, np.nan)).round(2),
+        "cot_index": ((net - lo) / rng * 100).where(enough).round(1),
+        "z": ((net - roll.mean()) / roll.std().replace(0, np.nan)).where(enough).round(2),
         "net_pct_oi": (net / oi.replace(0, np.nan) * 100).round(1),
-        "wow_change": net.diff(),
-        "n_history": net.expanding().count().clip(upper=LOOKBACK).astype(int),
-    }, index=df.index)
+        "wow_change": np.where(back >= 0, net.to_numpy() - net.to_numpy()[back], np.nan),
+        "n_history": net.rolling(f"{WINDOW_DAYS}D", min_periods=0).count().astype(int),
+    })
+    out.index = df.index
     return out
 
 
@@ -176,9 +199,10 @@ def build_history() -> pd.DataFrame:
     hist = pd.concat(rows, ignore_index=True)
     avail = release_times()
     hist["available_at"] = hist["report_date"].map(avail)
-    hist["primary"] = np.where(hist["sector"].isin(FINANCIAL), "levfund", "mm")
-    hist["primary_index"] = np.where(hist["primary"] == "levfund",
-                                     hist.get("levfund_cot_index"), hist.get("mm_cot_index"))
+    base = pd.Series(np.where(hist["sector"].isin(FINANCIAL), "levfund", "mm"), index=hist.index)
+    hist["primary"] = hist["symbol"].map(PRIMARY_OVERRIDE).fillna(base)
+    hist["primary_index"] = np.select([hist["primary"] == g for g in GROUP_LABEL],
+                                      [hist[f"{g}_cot_index"] for g in GROUP_LABEL], np.nan)
     hist["crowded"] = np.select([hist["primary_index"] >= CROWDED_HI,
                                  hist["primary_index"] <= CROWDED_LO], ["long", "short"], "")
     return hist.sort_values(["report_date", "symbol"]).reset_index(drop=True)
@@ -243,11 +267,12 @@ def latest_table(hist: pd.DataFrame, now: datetime) -> pd.DataFrame:
 
 
 def fmt_row(r: pd.Series) -> str:
-    g = "lev funds" if r["primary"] == "levfund" else "money mgrs"
+    g = GROUP_LABEL[r["primary"]]
     wow = r.get(f"{r['primary']}_wow_change")
     wow_s = f", {'+' if wow > 0 else ''}{wow:,.0f} w/w" if pd.notna(wow) else ""
-    spec = r.get("spec_cot_index")
-    spec_s = f"; large specs {spec:.0f}" if pd.notna(spec) else ""
+    other = "levfund" if r["primary"] == "spec" else "spec"      # the group shown for comparison
+    spec = r.get(f"{other}_cot_index")
+    spec_s = f"; {GROUP_LABEL[other]} {spec:.0f}" if pd.notna(spec) else ""
     px = ""
     if pd.notna(r.get("pos_in_4wk_range")):
         px = f"\n    price {r['pos_in_4wk_range']:.0f}% of 4-wk range, {r['vs_sma20_atr']:+.1f} ATR vs 20-day"
