@@ -73,6 +73,9 @@ BARS = [
     "PBJ",
     "NLR", "TAN", "ICLN", "PBW", "QCLN", "FAN", "PHO",
     "SRVR", "REZ",
+    # the whole-fund design's paper account (omhf scanner/paper_fund.py, Dec 26, 2026):
+    # broad commodities for its trend sleeve, and the three real funds tracked beside it
+    "DBC", "RSBT", "GDE", "UPRO",
     "SOCL", "ESPO",
 ]
 EARNINGS = ["NVDA", "MSFT", "GOOGL", "AMZN", "META", "AAPL", "AVGO", "TSLA", "AMD",
