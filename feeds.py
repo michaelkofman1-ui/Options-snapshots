@@ -391,6 +391,8 @@ def run_bars(rec: Recorder) -> None:
         rec.add("bars", "FAIL", f"Yahoo download failed: {type(e).__name__}: {str(e)[:150]}",
                 time.monotonic() - t0)
         return
+    # A futures row dated today isn't finished until midnight in New York.
+    got = {t: M.finished_only(t, f) for t, f in got.items()}
     # CME crypto futures: sessions rebuilt from hourly bars from the cutover on.
     # The first rebuild replaces Yahoo's daily rows for those dates, so the
     # held-close check is skipped once; a marker file records that it ran.
