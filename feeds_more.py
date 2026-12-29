@@ -144,6 +144,24 @@ def fetch_bars(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
     return out
 
 
+# ── futures daily rows: only once Yahoo has finished them ─────────────────
+# From the evening reopen until midnight New York time, Yahoo's daily row for a
+# futures market shows the NEXT session's first hours under today's date. From
+# Nov 5 to Dec 28, 2026 that made 81% of the rows stored in the evening wrong.
+# After midnight Yahoo splits the two and the finished day is right, so a row
+# is stored only once its date is over in New York. Rebuilding the day from
+# intraday bars was tried and rejected: in about half the markets Yahoo's
+# intraday bars follow a different contract month than its daily rows.
+def finished_only(ticker: str, f: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Futures rows (and the dollar index) dated before today in New York.
+    Every other ticker is returned as it is."""
+    if not (ticker.endswith("=F") or ticker == "DX-Y.NYB"):
+        return f
+    now = pd.Timestamp.now(tz="UTC") if now is None else now
+    today = now.tz_convert("America/New_York").strftime("%Y-%m-%d")
+    return f[f["date"] < today].reset_index(drop=True)
+
+
 # ── CME crypto futures: sessions from hourly bars ─────────────────────────
 # CME bitcoin and ether futures trade 24/7 since May 29, 2026. Yahoo's daily
 # rows for them stopped lining up with CME trade dates (weekend rows come and

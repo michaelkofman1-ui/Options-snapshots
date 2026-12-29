@@ -112,3 +112,55 @@ def test_crypto_sessions_start_at_cutover():
     h = pd.DataFrame({"Open": 1.0, "High": 2.0, "Low": 0.5, "Close": 1.5, "Volume": 1}, index=idx)
     out = M.session_bars(h, now=pd.Timestamp("2026-06-03", tz="America/Chicago"))
     assert list(out.date) == ["2026-06-01", "2026-06-02"]
+
+
+def test_futures_rows_wait_until_the_day_is_over_in_new_york():
+    import pandas as pd
+    import feeds_more as M
+    f = pd.DataFrame({"date": ["2026-12-24", "2026-12-28"], "close": [7494.25, 7480.0]})
+
+    def dates(ticker, now):
+        return list(M.finished_only(ticker, f, pd.Timestamp(now, tz="UTC")).date)
+
+    # 11:14 pm New York on Dec 28: the "Dec 28" row is really Dec 29's first hours.
+    for t in ("ES=F", "ZN=F", "DX-Y.NYB"):
+        assert dates(t, "2026-12-29 04:14") == ["2026-12-24"]
+        assert dates(t, "2026-12-29 05:20") == ["2026-12-24", "2026-12-28"]   # past midnight
+    # Stocks and indexes keep today's row.
+    assert dates("SPY", "2026-12-29 04:14") == ["2026-12-24", "2026-12-28"]
+    assert dates("^VIX", "2026-12-29 04:14") == ["2026-12-24", "2026-12-28"]
+    # Summer time: midnight in New York is 04:00 UTC.
+    g = pd.DataFrame({"date": ["2026-07-08"], "close": [1.0]})
+    assert M.finished_only("CL=F", g, pd.Timestamp("2026-07-09 03:59", tz="UTC")).empty
+    assert len(M.finished_only("CL=F", g, pd.Timestamp("2026-07-09 04:01", tz="UTC"))) == 1
+
+
+def test_run_bars_does_not_store_an_unfinished_futures_row(tmp_path, monkeypatch):
+    """Through run_bars itself: the evening leaves the held file alone, the night adds the right row."""
+    import pandas as pd
+    import feeds as F
+    import feeds_more as M
+    bars = tmp_path / "bars"
+    bars.mkdir()
+    cols = ["date", "open", "high", "low", "close", "volume"]
+    row = lambda d, c: [d, c, c + 1, c - 1, c, 10]                              # noqa: E731
+    for t in ("ES=F", "SPY"):
+        pd.DataFrame([row("2026-12-23", 100.0), row("2026-12-24", 101.0)], columns=cols).to_csv(
+            bars / f"{t}.csv", index=False)
+    monkeypatch.setattr(F, "EXT", tmp_path)
+    monkeypatch.setattr(M, "BARS", ["ES=F", "SPY"])
+    monkeypatch.setattr(M, "CRYPTO_SESSIONS", [])
+    monkeypatch.setattr(M, "fetch_crypto_sessions", lambda t: {})
+    keep = M.finished_only
+
+    def run(now, close):
+        monkeypatch.setattr(M, "finished_only", lambda t, f: keep(t, f, pd.Timestamp(now, tz="UTC")))
+        monkeypatch.setattr(M, "fetch_bars", lambda ts, period: {
+            t: pd.DataFrame([row("2026-12-24", 101.0), row("2026-12-28", close)], columns=cols) for t in ts})
+        F.run_bars(F.Recorder())
+        return {t: pd.read_csv(bars / f"{t}.csv").set_index("date")["close"].to_dict() for t in ("ES=F", "SPY")}
+
+    evening = run("2026-12-29 04:14", 999.0)
+    assert list(evening["ES=F"]) == ["2026-12-23", "2026-12-24"]
+    assert "2026-12-28" in evening["SPY"]
+    assert run("2026-12-29 05:20", 102.0)["ES=F"]["2026-12-28"] == 102.0

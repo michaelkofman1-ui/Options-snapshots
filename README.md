@@ -81,7 +81,7 @@ weekday mornings. It pulls from primary sources only and writes CSVs under
 | `cot/markets.csv` | contract code → market name and group | |
 | `cot/releases.csv` | nominal release (Friday 3:30 PM ET) and when we first saw each report | |
 | `fred/<SERIES>.csv` | FRED official API: Moody's BAA/AAA spreads, NASDAQ-100, VXN (2001 on), Treasury yields, real yields, breakevens, NFCI, Fed balance sheet, RRP, TGA, dollar, WTI, claims | back to the 1980s for credit and NASDAQ-100 |
-| `bars/<TICKER>.csv` | Yahoo daily OHLCV, dividends, splits: 40 ETFs, indexes, AI names, crypto | full history (QQQ from 1999) |
+| `bars/<TICKER>.csv` | Yahoo daily OHLCV, dividends, splits: 40 ETFs, indexes, AI names, crypto. Futures (`=F`) and the dollar index: a day's row is stored only after midnight New York time, when Yahoo has finished it | full history (QQQ from 1999) |
 | `events/macro.csv` | FRED release dates: CPI, jobs, PPI, retail sales, GDP, PCE, JOLTS, claims | 2000 on, plus scheduled |
 | `events/fomc.csv` | FOMC decision days (Fed calendar page) | 2021 on, plus scheduled |
 | `events/earnings.csv` | earnings dates, EPS estimate/actual, surprise %: 12 AI and mega-cap names | ~2002 on, plus next date |

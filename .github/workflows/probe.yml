@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probe:
@@ -18,7 +18,18 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch
-        timeout-minutes: 15
+        timeout-minutes: 35
         run: |
-          pip install -q pandas yfinance
-          python tools/fetch_futures_probe.py
+          pip install -q pandas openpyxl xlrd
+          python tools/probe.py tools/probe_urls.txt
+          python calendars.py probe/calendars
+      - name: Push to the probe branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan probe
+          git rm -rq --cached . >/dev/null
+          git add probe
+          git commit -q -m "probe $(date -u +%FT%TZ)"
+          git push -q -f origin probe
