@@ -152,13 +152,21 @@ def fetch_bars(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
 # is stored only once its date is over in New York. Rebuilding the day from
 # intraday bars was tried and rejected: in about half the markets Yahoo's
 # intraday bars follow a different contract month than its daily rows.
+# Cocoa is the exception: Yahoo only ever returns its latest row, and it has no
+# evening session, so today's row is right once its day is over at 5 pm.
+NO_EVENING_SESSION = ["CC=F"]
+
+
 def finished_only(ticker: str, f: pd.DataFrame, now: pd.Timestamp | None = None) -> pd.DataFrame:
     """Futures rows (and the dollar index) dated before today in New York.
     Every other ticker is returned as it is."""
     if not (ticker.endswith("=F") or ticker == "DX-Y.NYB"):
         return f
     now = pd.Timestamp.now(tz="UTC") if now is None else now
-    today = now.tz_convert("America/New_York").strftime("%Y-%m-%d")
+    ny = now.tz_convert("America/New_York")
+    today = ny.strftime("%Y-%m-%d")
+    if ticker in NO_EVENING_SESSION and ny.hour >= 17:
+        return f[f["date"] <= today].reset_index(drop=True)
     return f[f["date"] < today].reset_index(drop=True)
 
 

@@ -426,6 +426,9 @@ def run_bars(rec: Recorder) -> None:
         if t not in got:
             rec.add(name, "FAIL", "no data from Yahoo", 0)
             continue
+        if got[t].empty:       # Yahoo answered, but only with today's unfinished row
+            rec.add(name, "same", "today's row isn't finished yet; kept old rows", 0)
+            continue
         try:
             if t not in split:
                 check_bar_history(path, got[t])

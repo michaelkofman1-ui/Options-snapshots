@@ -164,3 +164,26 @@ def test_run_bars_does_not_store_an_unfinished_futures_row(tmp_path, monkeypatch
     assert list(evening["ES=F"]) == ["2026-12-23", "2026-12-24"]
     assert "2026-12-28" in evening["SPY"]
     assert run("2026-12-29 05:20", 102.0)["ES=F"]["2026-12-28"] == 102.0
+
+
+def test_cocoa_keeps_its_only_row_once_its_day_is_over(tmp_path, monkeypatch):
+    """Yahoo returns only cocoa's latest row: midday it waits without a failure, after 5 pm it's stored."""
+    import pandas as pd
+    import feeds as F
+    import feeds_more as M
+    bars = tmp_path / "bars"
+    bars.mkdir()
+    pd.DataFrame({"date": ["2026-12-24"], "close": [5692.0]}).to_csv(bars / "CC=F.csv", index=False)
+    monkeypatch.setattr(F, "EXT", tmp_path)
+    monkeypatch.setattr(M, "BARS", ["CC=F"])
+    monkeypatch.setattr(M, "CRYPTO_SESSIONS", [])
+    monkeypatch.setattr(M, "fetch_crypto_sessions", lambda t: {})
+    monkeypatch.setattr(M, "fetch_bars", lambda ts, period: {
+        "CC=F": pd.DataFrame({"date": ["2026-12-28"], "close": [5647.0]})})
+    keep = M.finished_only
+    for now, stored in (("2026-12-28 17:42", False), ("2026-12-28 22:15", True), ("2026-12-29 08:00", True)):
+        monkeypatch.setattr(M, "finished_only", lambda t, f, n=now: keep(t, f, pd.Timestamp(n, tz="UTC")))
+        rec = F.Recorder()
+        F.run_bars(rec)
+        assert not rec.failed, rec.rows
+        assert ("2026-12-28" in set(pd.read_csv(bars / "CC=F.csv")["date"])) is stored
