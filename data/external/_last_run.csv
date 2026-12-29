@@ -1,239 +1,239 @@
 feed,status,detail,seconds
-vol/VIX,same,"9346 rows, unchanged.",0.4
-vol/VIX9D,same,"4019 rows, unchanged.",0.2
-vol/VIX3M,same,"4345 rows, unchanged.",0.2
-vol/VIX6M,same,"4777 rows, unchanged.",0.2
-vol/VVIX,same,"5176 rows, unchanged.",0.2
-vol/VXN,same,"4351 rows, unchanged.",0.2
-vol/RVX,same,"4342 rows, unchanged.",0.2
-vol/SKEW,same,"9299 rows, unchanged.",0.2
-vol/GVZ,same,"4343 rows, unchanged.",0.2
-vol/OVX,same,"4343 rows, unchanged.",0.3
-vol/VXEEM,same,"3966 rows, unchanged.",0.3
-cot/legacy/2026,same,"18949 rows, unchanged.",1.3
-cot/tff/2026,same,"4680 rows, unchanged.",1.2
-cot/disagg/2026,same,"14266 rows, unchanged.",1.2
-fred/BAA10Y,same,"10244 rows, unchanged.",0.5
-fred/AAA10Y,same,"10991 rows, unchanged.",0.4
-fred/BAMLH0A0HYM2,warn,828 rows (+1). source no longer has 44 rows we hold; kept them.,0.3
-fred/BAMLC0A0CM,warn,827 rows (+1). source no longer has 44 rows we hold; kept them.,0.4
-fred/NASDAQ100,saved,10328 rows (+1).,0.8
-fred/NASDAQCOM,saved,14092 rows (+1).,0.4
-fred/VXNCLS,saved,6514 rows (+1).,0.5
-fred/DGS3MO,same,"11328 rows, unchanged.",0.4
+vol/VIX,same,"9346 rows, unchanged.",0.2
+vol/VIX9D,same,"4019 rows, unchanged.",0.1
+vol/VIX3M,same,"4345 rows, unchanged.",0.1
+vol/VIX6M,same,"4777 rows, unchanged.",0.1
+vol/VVIX,same,"5176 rows, unchanged.",0.1
+vol/VXN,same,"4351 rows, unchanged.",0.1
+vol/RVX,same,"4342 rows, unchanged.",0.1
+vol/SKEW,same,"9299 rows, unchanged.",0.1
+vol/GVZ,same,"4343 rows, unchanged.",0.1
+vol/OVX,same,"4343 rows, unchanged.",0.1
+vol/VXEEM,same,"3966 rows, unchanged.",0.2
+cot/legacy/2026,same,"18949 rows, unchanged.",1.0
+cot/tff/2026,same,"4680 rows, unchanged.",1.0
+cot/disagg/2026,same,"14266 rows, unchanged.",0.8
+fred/BAA10Y,same,"10244 rows, unchanged.",0.4
+fred/AAA10Y,same,"10991 rows, unchanged.",0.6
+fred/BAMLH0A0HYM2,warn,"828 rows, unchanged. source no longer has 44 rows we hold; kept them.",0.3
+fred/BAMLC0A0CM,warn,"827 rows, unchanged. source no longer has 44 rows we hold; kept them.",0.4
+fred/NASDAQ100,same,"10328 rows, unchanged.",0.5
+fred/NASDAQCOM,same,"14092 rows, unchanged.",0.6
+fred/VXNCLS,same,"6514 rows, unchanged.",0.5
+fred/DGS3MO,same,"11328 rows, unchanged.",0.5
 fred/DGS2,same,"12638 rows, unchanged.",0.4
-fred/DGS10,same,"16230 rows, unchanged.",0.4
+fred/DGS10,same,"16230 rows, unchanged.",0.5
 fred/T10Y2Y,same,"12639 rows, unchanged.",0.4
-fred/T10Y3M,same,"11248 rows, unchanged.",0.4
-fred/DFII10,same,"5999 rows, unchanged.",0.4
-fred/T10YIE,same,"6000 rows, unchanged.",0.4
-fred/NFCI,same,"2920 rows, unchanged.",0.3
-fred/ANFCI,same,"2920 rows, unchanged.",0.7
-fred/WALCL,same,"1254 rows, unchanged.",0.4
-fred/RRPONTSYD,same,"3396 rows, unchanged.",0.5
-fred/WTREGEN,same,"1254 rows, unchanged.",0.3
+fred/T10Y3M,same,"11248 rows, unchanged.",0.5
+fred/DFII10,same,"5999 rows, unchanged.",0.8
+fred/T10YIE,same,"6000 rows, unchanged.",0.6
+fred/NFCI,same,"2920 rows, unchanged.",0.7
+fred/ANFCI,same,"2920 rows, unchanged.",0.3
+fred/WALCL,same,"1254 rows, unchanged.",0.5
+fred/RRPONTSYD,same,"3396 rows, unchanged.",0.4
+fred/WTREGEN,same,"1254 rows, unchanged.",0.4
 fred/DTWEXBGS,same,"5259 rows, unchanged.",0.4
-fred/DCOILWTICO,same,"9571 rows, unchanged.",0.5
-fred/ICSA,same,"3129 rows, unchanged.",0.5
-bars/BTC=F sessions,same,"2282 rows, unchanged.",0.0
-bars/ETH=F sessions,same,"1494 rows, unchanged.",0.0
-bars/QQQ,saved,6995 rows (+1).,0.0
-bars/SPY,saved,8537 rows (+1).,0.0
-bars/IWM,saved,6687 rows (+1).,0.0
-bars/DIA,saved,7281 rows (+1).,0.0
-bars/^NDX,saved,10391 rows (+1). 1 values revised.,0.0
-bars/^GSPC,saved,24866 rows (+1). 1 values revised.,0.0
-bars/^RUT,saved,9900 rows (+1). 2 values revised.,0.0
-bars/SMH,saved,6682 rows (+1).,0.0
-bars/SOXX,saved,6403 rows (+1).,0.0
-bars/XLK,saved,7047 rows (+1).,0.0
-bars/NVDA,saved,7027 rows (+1).,0.0
-bars/MSFT,saved,10278 rows (+1).,0.0
-bars/GOOGL,saved,5626 rows (+1).,0.0
-bars/AMZN,saved,7452 rows (+1).,0.0
-bars/META,saved,3674 rows (+1).,0.0
-bars/AAPL,saved,11604 rows (+1).,0.0
-bars/AVGO,saved,4376 rows (+1).,0.0
-bars/TSLA,saved,4151 rows (+1).,0.0
-bars/AMD,saved,11792 rows (+1).,0.0
-bars/TSM,saved,7350 rows (+1).,0.0
-bars/ORCL,saved,10279 rows (+1).,0.0
-bars/PLTR,saved,1569 rows (+1).,0.0
-bars/TLT,saved,6144 rows (+1).,0.0
-bars/IEF,saved,6144 rows (+1).,0.0
-bars/SHY,saved,6144 rows (+1).,0.0
-bars/HYG,saved,4962 rows (+1).,0.0
-bars/LQD,saved,6144 rows (+1).,0.0
-bars/UUP,saved,4990 rows (+1).,0.0
-bars/GLD,saved,5562 rows (+1).,0.0
-bars/SLV,saved,5200 rows (+1).,0.0
-bars/USO,saved,5213 rows (+1).,0.0
-bars/UNG,saved,4957 rows (+1).,0.0
-bars/DBA,saved,5027 rows (+1).,0.0
-bars/XLE,saved,7047 rows (+1).,0.0
-bars/XLF,saved,7047 rows (+1).,0.0
-bars/EEM,saved,5966 rows (+1).,0.0
-bars/FXI,saved,5591 rows (+1).,0.0
-bars/IEI,saved,5023 rows (+1).,0.0
-bars/FXE,saved,5294 rows (+1).,0.0
-bars/FXY,saved,5001 rows (+1).,0.0
-bars/FXB,saved,5160 rows (+1).,0.0
-bars/FXA,saved,5160 rows (+1).,0.0
-bars/FXC,saved,5160 rows (+1).,0.0
-bars/FXF,saved,5160 rows (+1).,0.0
-bars/IBIT,saved,744 rows (+1).,0.0
-bars/ETHA,saved,612 rows (+1).,0.0
-bars/UGA,saved,4739 rows (+1).,0.0
-bars/CPER,saved,3801 rows (+1).,0.0
-bars/PPLT,saved,4269 rows (+1).,0.0
-bars/CORN,saved,4165 rows (+1).,0.0
-bars/SOYB,saved,3842 rows (+1).,0.0
-bars/WEAT,saved,3842 rows (+1).,0.0
-bars/CANE,saved,3842 rows (+1).,0.0
-bars/BTC-USD,saved,4487 rows (+1). 4 values revised.,0.0
-bars/ETH-USD,saved,3338 rows (+1). 3 values revised.,0.0
-bars/SOL-USD,saved,2455 rows (+1). 4 values revised.,0.0
+fred/DCOILWTICO,same,"9571 rows, unchanged.",0.4
+fred/ICSA,same,"3129 rows, unchanged.",0.4
+bars/BTC=F sessions,saved,2282 rows (+0). 237 values revised.,0.0
+bars/ETH=F sessions,saved,1494 rows (+0). 173 values revised.,0.0
+bars/QQQ,saved,6995 rows (+0). 3 values revised.,0.0
+bars/SPY,saved,8537 rows (+0). 3 values revised.,0.0
+bars/IWM,saved,6687 rows (+0). 3 values revised.,0.0
+bars/DIA,saved,7281 rows (+0). 3 values revised.,0.0
+bars/^NDX,saved,10391 rows (+0). 3 values revised.,0.0
+bars/^GSPC,saved,24866 rows (+0). 3 values revised.,0.0
+bars/^RUT,saved,9900 rows (+0). 2 values revised.,0.0
+bars/SMH,saved,6682 rows (+0). 3 values revised.,0.0
+bars/SOXX,saved,6403 rows (+0). 3 values revised.,0.0
+bars/XLK,saved,7047 rows (+0). 3 values revised.,0.0
+bars/NVDA,saved,7027 rows (+0). 3 values revised.,0.0
+bars/MSFT,saved,10278 rows (+0). 2 values revised.,0.0
+bars/GOOGL,saved,5626 rows (+0). 2 values revised.,0.0
+bars/AMZN,saved,7452 rows (+0). 3 values revised.,0.0
+bars/META,saved,3674 rows (+0). 3 values revised.,0.0
+bars/AAPL,saved,11604 rows (+0). 2 values revised.,0.0
+bars/AVGO,saved,4376 rows (+0). 3 values revised.,0.0
+bars/TSLA,saved,4151 rows (+0). 3 values revised.,0.0
+bars/AMD,saved,11792 rows (+0). 2 values revised.,0.0
+bars/TSM,saved,7350 rows (+0). 3 values revised.,0.0
+bars/ORCL,saved,10279 rows (+0). 3 values revised.,0.0
+bars/PLTR,saved,1569 rows (+0). 2 values revised.,0.0
+bars/TLT,saved,6144 rows (+0). 2 values revised.,0.0
+bars/IEF,saved,6144 rows (+0). 3 values revised.,0.0
+bars/SHY,saved,6144 rows (+0). 2 values revised.,0.0
+bars/HYG,saved,4962 rows (+0). 2 values revised.,0.0
+bars/LQD,saved,6144 rows (+0). 2 values revised.,0.0
+bars/UUP,saved,4990 rows (+0). 3 values revised.,0.0
+bars/GLD,saved,5562 rows (+0). 3 values revised.,0.0
+bars/SLV,saved,5200 rows (+0). 3 values revised.,0.0
+bars/USO,saved,5213 rows (+0). 3 values revised.,0.0
+bars/UNG,saved,4957 rows (+0). 3 values revised.,0.0
+bars/DBA,saved,5027 rows (+0). 2 values revised.,0.0
+bars/XLE,saved,7047 rows (+0). 3 values revised.,0.0
+bars/XLF,saved,7047 rows (+0). 3 values revised.,0.0
+bars/EEM,saved,5966 rows (+0). 3 values revised.,0.0
+bars/FXI,saved,5591 rows (+0). 3 values revised.,0.0
+bars/IEI,saved,5023 rows (+0). 2 values revised.,0.0
+bars/FXE,saved,5294 rows (+0). 3 values revised.,0.0
+bars/FXY,saved,5001 rows (+0). 3 values revised.,0.0
+bars/FXB,saved,5160 rows (+0). 4 values revised.,0.0
+bars/FXA,saved,5160 rows (+0). 3 values revised.,0.0
+bars/FXC,saved,5160 rows (+0). 3 values revised.,0.0
+bars/FXF,saved,5160 rows (+0). 3 values revised.,0.0
+bars/IBIT,saved,744 rows (+0). 3 values revised.,0.0
+bars/ETHA,saved,612 rows (+0). 3 values revised.,0.0
+bars/UGA,saved,4739 rows (+0). 1 values revised.,0.0
+bars/CPER,saved,3801 rows (+0). 3 values revised.,0.0
+bars/PPLT,saved,4269 rows (+0). 3 values revised.,0.0
+bars/CORN,saved,4165 rows (+0). 2 values revised.,0.0
+bars/SOYB,saved,3842 rows (+0). 3 values revised.,0.0
+bars/WEAT,saved,3842 rows (+0). 2 values revised.,0.0
+bars/CANE,saved,3842 rows (+0). 3 values revised.,0.0
+bars/BTC-USD,saved,4487 rows (+0). 3 values revised.,0.0
+bars/ETH-USD,saved,3338 rows (+0). 3 values revised.,0.0
+bars/SOL-USD,saved,2455 rows (+0). 3 values revised.,0.0
 bars/^KS11,same,"7396 rows, unchanged.",0.0
 bars/000660.KS,same,"6745 rows, unchanged.",0.0
 bars/005930.KS,same,"6745 rows, unchanged.",0.0
 bars/^TWII,same,"7227 rows, unchanged.",0.0
 bars/2330.TW,same,"6709 rows, unchanged.",0.0
-bars/EWY,saved,6697 rows (+1).,0.0
-bars/EWT,saved,6668 rows (+1).,0.0
-bars/ASML,saved,8001 rows (+1).,0.0
-bars/ES=F,saved,6635 rows (+0). 5 values revised.,0.0
-bars/NQ=F,saved,6635 rows (+0). 5 values revised.,0.0
-bars/RTY=F,saved,2385 rows (+0). 5 values revised.,0.0
-bars/YM=F,saved,6226 rows (+0). 5 values revised.,0.0
-bars/ZT=F,saved,6663 rows (+0). 5 values revised.,0.0
-bars/ZF=F,saved,6609 rows (+0). 5 values revised.,0.0
-bars/ZN=F,saved,6597 rows (+0). 4 values revised.,0.0
-bars/TN=F,saved,3107 rows (+0). 5 values revised.,0.0
-bars/ZB=F,saved,6603 rows (+0). 5 values revised.,0.0
-bars/UB=F,saved,4267 rows (+0). 5 values revised.,0.0
-bars/6E=F,saved,6637 rows (+0). 5 values revised.,0.0
-bars/6J=F,saved,6560 rows (+0). 5 values revised.,0.0
-bars/6B=F,saved,6551 rows (+0). 5 values revised.,0.0
-bars/6A=F,saved,6540 rows (+0). 5 values revised.,0.0
-bars/6C=F,saved,6657 rows (+0). 5 values revised.,0.0
-bars/6S=F,saved,6545 rows (+0). 5 values revised.,0.0
-bars/6M=F,saved,6397 rows (+0). 5 values revised.,0.0
-bars/DX-Y.NYB,saved,14216 rows (+0). 4 values revised.,0.0
-bars/CL=F,saved,6616 rows (+0). 5 values revised.,0.0
-bars/NG=F,saved,6613 rows (+0). 5 values revised.,0.0
-bars/RB=F,saved,6571 rows (+0). 4 values revised.,0.0
-bars/HO=F,saved,6610 rows (+0). 5 values revised.,0.0
-bars/GC=F,saved,6608 rows (+0). 5 values revised.,0.0
-bars/SI=F,saved,6609 rows (+0). 5 values revised.,0.0
-bars/HG=F,saved,6612 rows (+0). 5 values revised.,0.0
-bars/PL=F,saved,6635 rows (+0). 5 values revised.,0.0
-bars/ZC=F,saved,6618 rows (+0). 5 values revised.,0.0
-bars/ZS=F,saved,6610 rows (+0). 4 values revised.,0.0
-bars/ZW=F,saved,6630 rows (+0). 5 values revised.,0.0
+bars/EWY,saved,6697 rows (+0). 3 values revised.,0.0
+bars/EWT,saved,6668 rows (+0). 3 values revised.,0.0
+bars/ASML,saved,8001 rows (+0). 3 values revised.,0.0
+bars/ES=F,same,"6635 rows, unchanged.",0.0
+bars/NQ=F,same,"6635 rows, unchanged.",0.0
+bars/RTY=F,same,"2385 rows, unchanged.",0.0
+bars/YM=F,same,"6226 rows, unchanged.",0.0
+bars/ZT=F,same,"6663 rows, unchanged.",0.0
+bars/ZF=F,same,"6609 rows, unchanged.",0.0
+bars/ZN=F,same,"6597 rows, unchanged.",0.0
+bars/TN=F,same,"3107 rows, unchanged.",0.0
+bars/ZB=F,same,"6603 rows, unchanged.",0.0
+bars/UB=F,same,"4267 rows, unchanged.",0.0
+bars/6E=F,same,"6637 rows, unchanged.",0.0
+bars/6J=F,same,"6560 rows, unchanged.",0.0
+bars/6B=F,same,"6551 rows, unchanged.",0.0
+bars/6A=F,same,"6540 rows, unchanged.",0.0
+bars/6C=F,same,"6657 rows, unchanged.",0.0
+bars/6S=F,same,"6545 rows, unchanged.",0.0
+bars/6M=F,same,"6397 rows, unchanged.",0.0
+bars/DX-Y.NYB,same,"14216 rows, unchanged.",0.0
+bars/CL=F,same,"6616 rows, unchanged.",0.0
+bars/NG=F,same,"6613 rows, unchanged.",0.0
+bars/RB=F,same,"6571 rows, unchanged.",0.0
+bars/HO=F,same,"6610 rows, unchanged.",0.0
+bars/GC=F,same,"6608 rows, unchanged.",0.0
+bars/SI=F,same,"6609 rows, unchanged.",0.0
+bars/HG=F,same,"6612 rows, unchanged.",0.0
+bars/PL=F,same,"6635 rows, unchanged.",0.0
+bars/ZC=F,same,"6618 rows, unchanged.",0.0
+bars/ZS=F,same,"6610 rows, unchanged.",0.0
+bars/ZW=F,same,"6630 rows, unchanged.",0.0
 bars/KE=F,same,"6608 rows, unchanged.",0.0
-bars/ZL=F,saved,6659 rows (+0). 5 values revised.,0.0
-bars/ZM=F,saved,6621 rows (+0). 5 values revised.,0.0
-bars/KC=F,saved,6766 rows (+0). 3 values revised.,0.0
-bars/SB=F,saved,6729 rows (+0). 1 values revised.,0.0
+bars/ZL=F,same,"6659 rows, unchanged.",0.0
+bars/ZM=F,same,"6621 rows, unchanged.",0.0
+bars/KC=F,same,"6766 rows, unchanged.",0.0
+bars/SB=F,same,"6729 rows, unchanged.",0.0
 bars/CC=F,FAIL,source returned no rows,0.0
-bars/CT=F,saved,6768 rows (+0). 4 values revised.,0.0
-bars/LE=F,saved,6473 rows (+0). 3 values revised.,0.0
-bars/HE=F,saved,6541 rows (+0). 2 values revised.,0.0
-bars/^VIX,saved,9319 rows (+1).,0.0
-bars/^VVIX,saved,5020 rows (+1).,0.0
-bars/^VXN,saved,6522 rows (+1).,0.0
-bars/XLV,saved,7047 rows (+1).,0.0
-bars/XLI,saved,7047 rows (+1).,0.0
-bars/XLY,saved,7047 rows (+1).,0.0
-bars/XLP,saved,7047 rows (+1).,0.0
-bars/XLU,saved,7047 rows (+1).,0.0
-bars/XLB,saved,7047 rows (+1).,0.0
-bars/XLC,saved,2144 rows (+1).,0.0
-bars/IYR,saved,6672 rows (+1).,0.0
-bars/XSD,saved,5257 rows (+1).,0.0
-bars/IGV,saved,6401 rows (+1).,0.0
-bars/XSW,saved,3834 rows (+1).,0.0
-bars/SKYY,saved,3894 rows (+1).,0.0
-bars/HACK,saved,3049 rows (+1).,0.0
-bars/CIBR,saved,2888 rows (+1).,0.0
-bars/BUG,saved,1798 rows (+1).,0.0
-bars/FDN,saved,5161 rows (+1).,0.0
-bars/AIQ,saved,2167 rows (+1).,0.0
-bars/BOTZ,saved,2588 rows (+1).,0.0
-bars/ROBO,saved,3316 rows (+1).,0.0
-bars/QTUM,saved,2090 rows (+1).,0.0
-bars/WCLD,saved,1838 rows (+1).,0.0
-bars/BLOK,saved,2244 rows (+1).,0.0
-bars/XBI,saved,5257 rows (+1).,0.0
-bars/IBB,saved,6508 rows (+1).,0.0
-bars/BBH,saved,6815 rows (+1).,0.0
-bars/FBT,saved,5161 rows (+1).,0.0
-bars/ARKG,saved,3057 rows (+1).,0.0
-bars/WDNA,saved,1400 rows (+1).,0.0
-bars/GNOM,saved,1941 rows (+1).,0.0
-bars/XPH,saved,5162 rows (+1).,0.0
-bars/IHE,saved,5195 rows (+1).,0.0
-bars/PJP,saved,5413 rows (+1).,0.0
-bars/IHI,saved,5195 rows (+1).,0.0
-bars/XHE,saved,4004 rows (+1).,0.0
-bars/IHF,saved,5195 rows (+1).,0.0
-bars/XHS,saved,3834 rows (+1).,0.0
-bars/KRE,saved,5162 rows (+1).,0.0
-bars/KBE,saved,5312 rows (+1).,0.0
-bars/KIE,saved,5312 rows (+1).,0.0
-bars/IAI,saved,5195 rows (+1).,0.0
-bars/FINX,saved,2588 rows (+1).,0.0
-bars/IPAY,saved,2881 rows (+1).,0.0
-bars/KBWP,saved,4028 rows (+1).,0.0
-bars/XOP,saved,5162 rows (+1).,0.0
-bars/OIH,saved,6499 rows (+1).,0.0
-bars/XES,saved,5162 rows (+1).,0.0
-bars/IEO,saved,5195 rows (+1).,0.0
-bars/URA,saved,4060 rows (+1).,0.0
-bars/URNM,saved,1776 rows (+1).,0.0
-bars/ITA,saved,5195 rows (+1).,0.0
-bars/XAR,saved,3834 rows (+1).,0.0
-bars/PPA,saved,5326 rows (+1).,0.0
-bars/IYT,saved,5784 rows (+1).,0.0
-bars/XTN,saved,4004 rows (+1).,0.0
-bars/JETS,saved,2934 rows (+1).,0.0
-bars/PAVE,saved,2467 rows (+1).,0.0
-bars/UFO,saved,1940 rows (+1).,0.0
-bars/GRID,saved,4304 rows (+1).,0.0
-bars/XME,saved,5162 rows (+1).,0.0
-bars/PICK,saved,3748 rows (+1).,0.0
-bars/GDX,saved,5184 rows (+1).,0.0
-bars/GDXJ,saved,4308 rows (+1).,0.0
-bars/SIL,saved,4200 rows (+1).,0.0
-bars/COPX,saved,4200 rows (+1).,0.0
-bars/LIT,saved,4134 rows (+1).,0.0
-bars/REMX,saved,4066 rows (+1).,0.0
-bars/SLX,saved,5081 rows (+1).,0.0
-bars/WOOD,saved,4657 rows (+1).,0.0
-bars/MOO,saved,4860 rows (+1).,0.0
-bars/XRT,saved,5162 rows (+1).,0.0
-bars/ITB,saved,5195 rows (+1).,0.0
-bars/XHB,saved,5257 rows (+1).,0.0
-bars/PEJ,saved,5413 rows (+1).,0.0
-bars/IBUY,saved,2689 rows (+1).,0.0
-bars/DRIV,saved,2188 rows (+1).,0.0
-bars/PBJ,saved,5413 rows (+1).,0.0
-bars/NLR,saved,4874 rows (+1).,0.0
-bars/TAN,saved,4707 rows (+1).,0.0
-bars/ICLN,saved,4657 rows (+1).,0.0
-bars/PBW,saved,5491 rows (+1).,0.0
-bars/QCLN,saved,5000 rows (+1).,0.0
-bars/FAN,saved,4655 rows (+1).,0.0
-bars/PHO,saved,5298 rows (+1).,0.0
-bars/SRVR,saved,2167 rows (+1).,0.0
-bars/REZ,saved,4945 rows (+1).,0.0
-bars/SOCL,saved,3801 rows (+1).,0.0
-bars/ESPO,saved,2060 rows (+1).,0.0
-events/macro,saved,3235 rows (53 upcoming),4.6
-events/fomc,same,"58 rows, unchanged",0.2
-events/earnings,same,"1010 rows, unchanged",6.8
-events/auctions,same,"1474 rows, unchanged",0.9
-events/central_banks,warn,"1259 rows, unchanged. Missing: BoC: RuntimeError",13.1
+bars/CT=F,same,"6768 rows, unchanged.",0.0
+bars/LE=F,same,"6473 rows, unchanged.",0.0
+bars/HE=F,same,"6541 rows, unchanged.",0.0
+bars/^VIX,saved,9319 rows (+0). 1 values revised.,0.0
+bars/^VVIX,saved,5020 rows (+0). 2 values revised.,0.0
+bars/^VXN,saved,6522 rows (+0). 2 values revised.,0.0
+bars/XLV,saved,7047 rows (+0). 3 values revised.,0.0
+bars/XLI,saved,7047 rows (+0). 3 values revised.,0.0
+bars/XLY,saved,7047 rows (+0). 3 values revised.,0.0
+bars/XLP,saved,7047 rows (+0). 2 values revised.,0.0
+bars/XLU,saved,7047 rows (+0). 2 values revised.,0.0
+bars/XLB,saved,7047 rows (+0). 2 values revised.,0.0
+bars/XLC,saved,2144 rows (+0). 3 values revised.,0.0
+bars/IYR,saved,6672 rows (+0). 3 values revised.,0.0
+bars/XSD,saved,5257 rows (+0). 3 values revised.,0.0
+bars/IGV,saved,6401 rows (+0). 3 values revised.,0.0
+bars/XSW,saved,3834 rows (+0). 3 values revised.,0.0
+bars/SKYY,saved,3894 rows (+0). 2 values revised.,0.0
+bars/HACK,saved,3049 rows (+0). 2 values revised.,0.0
+bars/CIBR,saved,2888 rows (+0). 2 values revised.,0.0
+bars/BUG,saved,1798 rows (+0). 2 values revised.,0.0
+bars/FDN,saved,5161 rows (+0). 3 values revised.,0.0
+bars/AIQ,saved,2167 rows (+0). 3 values revised.,0.0
+bars/BOTZ,saved,2588 rows (+0). 3 values revised.,0.0
+bars/ROBO,saved,3316 rows (+0). 3 values revised.,0.0
+bars/QTUM,saved,2090 rows (+0). 3 values revised.,0.0
+bars/WCLD,saved,1838 rows (+0). 2 values revised.,0.0
+bars/BLOK,saved,2244 rows (+0). 3 values revised.,0.0
+bars/XBI,saved,5257 rows (+0). 2 values revised.,0.0
+bars/IBB,saved,6508 rows (+0). 2 values revised.,0.0
+bars/BBH,saved,6815 rows (+0). 2 values revised.,0.0
+bars/FBT,saved,5161 rows (+0). 2 values revised.,0.0
+bars/ARKG,saved,3057 rows (+0). 2 values revised.,0.0
+bars/WDNA,same,"1400 rows, unchanged.",0.0
+bars/GNOM,saved,1941 rows (+0). 2 values revised.,0.0
+bars/XPH,saved,5162 rows (+0). 2 values revised.,0.0
+bars/IHE,saved,5195 rows (+0). 2 values revised.,0.0
+bars/PJP,saved,5413 rows (+0). 2 values revised.,0.0
+bars/IHI,saved,5195 rows (+0). 2 values revised.,0.0
+bars/XHE,saved,4004 rows (+0). 3 values revised.,0.0
+bars/IHF,saved,5195 rows (+0). 2 values revised.,0.0
+bars/XHS,saved,3834 rows (+0). 3 values revised.,0.0
+bars/KRE,saved,5162 rows (+0). 3 values revised.,0.0
+bars/KBE,saved,5312 rows (+0). 3 values revised.,0.0
+bars/KIE,saved,5312 rows (+0). 2 values revised.,0.0
+bars/IAI,saved,5195 rows (+0). 3 values revised.,0.0
+bars/FINX,saved,2588 rows (+0). 3 values revised.,0.0
+bars/IPAY,saved,2881 rows (+0). 3 values revised.,0.0
+bars/KBWP,saved,4028 rows (+0). 2 values revised.,0.0
+bars/XOP,saved,5162 rows (+0). 2 values revised.,0.0
+bars/OIH,saved,6499 rows (+0). 2 values revised.,0.0
+bars/XES,saved,5162 rows (+0). 3 values revised.,0.0
+bars/IEO,saved,5195 rows (+0). 3 values revised.,0.0
+bars/URA,saved,4060 rows (+0). 3 values revised.,0.0
+bars/URNM,saved,1776 rows (+0). 3 values revised.,0.0
+bars/ITA,saved,5195 rows (+0). 3 values revised.,0.0
+bars/XAR,saved,3834 rows (+0). 3 values revised.,0.0
+bars/PPA,saved,5326 rows (+0). 3 values revised.,0.0
+bars/IYT,saved,5784 rows (+0). 3 values revised.,0.0
+bars/XTN,saved,4004 rows (+0). 3 values revised.,0.0
+bars/JETS,saved,2934 rows (+0). 3 values revised.,0.0
+bars/PAVE,saved,2467 rows (+0). 3 values revised.,0.0
+bars/UFO,saved,1940 rows (+0). 2 values revised.,0.0
+bars/GRID,saved,4304 rows (+0). 3 values revised.,0.0
+bars/XME,saved,5162 rows (+0). 3 values revised.,0.0
+bars/PICK,saved,3748 rows (+0). 2 values revised.,0.0
+bars/GDX,saved,5184 rows (+0). 3 values revised.,0.0
+bars/GDXJ,saved,4308 rows (+0). 3 values revised.,0.0
+bars/SIL,saved,4200 rows (+0). 3 values revised.,0.0
+bars/COPX,saved,4200 rows (+0). 3 values revised.,0.0
+bars/LIT,saved,4134 rows (+0). 2 values revised.,0.0
+bars/REMX,saved,4066 rows (+0). 3 values revised.,0.0
+bars/SLX,saved,5081 rows (+0). 1 values revised.,0.0
+bars/WOOD,saved,4657 rows (+0). 3 values revised.,0.0
+bars/MOO,saved,4860 rows (+0). 3 values revised.,0.0
+bars/XRT,saved,5162 rows (+0). 2 values revised.,0.0
+bars/ITB,saved,5195 rows (+0). 3 values revised.,0.0
+bars/XHB,saved,5257 rows (+0). 3 values revised.,0.0
+bars/PEJ,saved,5413 rows (+0). 3 values revised.,0.0
+bars/IBUY,saved,2689 rows (+0). 4 values revised.,0.0
+bars/DRIV,saved,2188 rows (+0). 3 values revised.,0.0
+bars/PBJ,saved,5413 rows (+0). 1 values revised.,0.0
+bars/NLR,saved,4874 rows (+0). 3 values revised.,0.0
+bars/TAN,saved,4707 rows (+0). 3 values revised.,0.0
+bars/ICLN,saved,4657 rows (+0). 3 values revised.,0.0
+bars/PBW,saved,5491 rows (+0). 3 values revised.,0.0
+bars/QCLN,saved,5000 rows (+0). 3 values revised.,0.0
+bars/FAN,saved,4655 rows (+0). 3 values revised.,0.0
+bars/PHO,saved,5298 rows (+0). 3 values revised.,0.0
+bars/SRVR,saved,2167 rows (+0). 3 values revised.,0.0
+bars/REZ,saved,4945 rows (+0). 2 values revised.,0.0
+bars/SOCL,saved,3801 rows (+0). 2 values revised.,0.0
+bars/ESPO,saved,2060 rows (+0). 3 values revised.,0.0
+events/macro,same,"3235 rows, unchanged",5.1
+events/fomc,same,"58 rows, unchanged",0.1
+events/earnings,saved,1010 rows (12 upcoming),6.4
+events/auctions,same,"1474 rows, unchanged",0.8
+events/central_banks,warn,"1259 rows, unchanged. Missing: BoC: RuntimeError",12.8
 events/eia,FAIL,RuntimeError: GET failed after 2 tries (HTTPError 403),5.2
-events/usda,same,"728 rows, unchanged",8.1
+events/usda,same,"728 rows, unchanged",2.9
 events/opec,warn,not collected: opec.org refuses automated requests (403); CL/RB/HO use the EIA petroleum report only,0.0
