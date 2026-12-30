@@ -1,6 +1,6 @@
 feed,status,detail,seconds
-bars/BTC=F sessions,same,"2283 rows, unchanged.",0
-bars/ETH=F sessions,same,"1495 rows, unchanged.",0
+bars/BTC=F sessions,saved,2283 rows (+0). 238 values revised.,0
+bars/ETH=F sessions,saved,1495 rows (+0). 173 values revised.,0
 bars/QQQ,same,"6995 rows, unchanged.",0
 bars/SPY,same,"8537 rows, unchanged.",0
 bars/IWM,same,"6687 rows, unchanged.",0
@@ -54,10 +54,10 @@ bars/CORN,same,"4165 rows, unchanged.",0
 bars/SOYB,same,"3842 rows, unchanged.",0
 bars/WEAT,same,"3842 rows, unchanged.",0
 bars/CANE,same,"3842 rows, unchanged.",0
-bars/BTC-USD,saved,4488 rows (+0). 2 values revised.,0
+bars/BTC-USD,saved,4488 rows (+0). 3 values revised.,0
 bars/ETH-USD,saved,3339 rows (+0). 3 values revised.,0
 bars/SOL-USD,saved,2456 rows (+0). 2 values revised.,0
-bars/^KS11,same,"7397 rows, unchanged.",0
+bars/^KS11,saved,7397 rows (+0). 1 values revised.,0
 bars/000660.KS,saved,6746 rows (+0). 1 values revised.,0
 bars/005930.KS,saved,6746 rows (+0). 1 values revised.,0
 bars/^TWII,same,"7228 rows, unchanged.",0
