@@ -56,7 +56,7 @@ bars/WEAT,same,"3843 rows, unchanged.",0
 bars/CANE,same,"3843 rows, unchanged.",0
 bars/BTC-USD,saved,4489 rows (+0). 2 values revised.,0
 bars/ETH-USD,saved,3340 rows (+0). 2 values revised.,0
-bars/SOL-USD,saved,2457 rows (+0). 2 values revised.,0
+bars/SOL-USD,saved,2457 rows (+0). 3 values revised.,0
 bars/^KS11,same,"7397 rows, unchanged.",0
 bars/000660.KS,same,"6746 rows, unchanged.",0
 bars/005930.KS,same,"6746 rows, unchanged.",0
@@ -103,7 +103,7 @@ bars/CC=F,FAIL,source returned no rows,0
 bars/CT=F,same,"6770 rows, unchanged.",0
 bars/LE=F,same,"6475 rows, unchanged.",0
 bars/HE=F,same,"6543 rows, unchanged.",0
-bars/^VIX,saved,9321 rows (+0). 1 values revised.,0
+bars/^VIX,saved,9321 rows (+0). 2 values revised.,0
 bars/^VVIX,same,"5021 rows, unchanged.",0
 bars/^VXN,same,"6523 rows, unchanged.",0
 bars/XLV,same,"7048 rows, unchanged.",0
