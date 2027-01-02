@@ -1,45 +1,45 @@
 feed,status,detail,seconds
-vol/VIX,same,"9349 rows, unchanged.",0.4
+vol/VIX,same,"9349 rows, unchanged.",0.3
 vol/VIX9D,same,"4022 rows, unchanged.",0.2
-vol/VIX3M,same,"4348 rows, unchanged.",0.2
-vol/VIX6M,same,"4780 rows, unchanged.",0.2
-vol/VVIX,same,"5179 rows, unchanged.",0.2
+vol/VIX3M,same,"4348 rows, unchanged.",0.1
+vol/VIX6M,same,"4780 rows, unchanged.",0.1
+vol/VVIX,same,"5179 rows, unchanged.",0.1
 vol/VXN,same,"4354 rows, unchanged.",0.2
 vol/RVX,same,"4345 rows, unchanged.",0.2
 vol/SKEW,same,"9302 rows, unchanged.",0.2
 vol/GVZ,same,"4346 rows, unchanged.",0.2
-vol/OVX,same,"4346 rows, unchanged.",0.2
+vol/OVX,same,"4346 rows, unchanged.",0.1
 vol/VXEEM,same,"3969 rows, unchanged.",0.2
-cot/legacy/2027,same,no rows in window,0.6
+cot/legacy/2027,same,no rows in window,0.3
 cot/legacy/2026,same,"19322 rows, unchanged.",0.8
 cot/tff/2027,same,no rows in window,0.5
-cot/tff/2026,same,"4769 rows, unchanged.",0.7
+cot/tff/2026,same,"4769 rows, unchanged.",0.8
 cot/disagg/2027,same,no rows in window,0.5
-cot/disagg/2026,same,"14546 rows, unchanged.",1.6
-fred/BAA10Y,same,"10248 rows, unchanged.",0.5
-fred/AAA10Y,same,"10995 rows, unchanged.",0.5
-fred/BAMLH0A0HYM2,warn,"830 rows, unchanged. source no longer has 45 rows we hold; kept them.",0.4
+cot/disagg/2026,same,"14546 rows, unchanged.",1.3
+fred/BAA10Y,same,"10248 rows, unchanged.",0.6
+fred/AAA10Y,same,"10995 rows, unchanged.",0.7
+fred/BAMLH0A0HYM2,warn,"830 rows, unchanged. source no longer has 45 rows we hold; kept them.",0.3
 fred/BAMLC0A0CM,warn,"829 rows, unchanged. source no longer has 45 rows we hold; kept them.",0.3
-fred/NASDAQ100,saved,10331 rows (+1).,0.5
-fred/NASDAQCOM,saved,14095 rows (+1).,0.5
-fred/VXNCLS,same,"6516 rows, unchanged.",0.6
-fred/DGS3MO,same,"11331 rows, unchanged.",0.4
-fred/DGS2,same,"12641 rows, unchanged.",0.4
-fred/DGS10,same,"16233 rows, unchanged.",0.4
+fred/NASDAQ100,same,"10331 rows, unchanged.",0.3
+fred/NASDAQCOM,same,"14095 rows, unchanged.",0.5
+fred/VXNCLS,same,"6516 rows, unchanged.",0.3
+fred/DGS3MO,same,"11331 rows, unchanged.",0.5
+fred/DGS2,same,"12641 rows, unchanged.",0.6
+fred/DGS10,same,"16233 rows, unchanged.",0.5
 fred/T10Y2Y,same,"12642 rows, unchanged.",0.5
-fred/T10Y3M,same,"11251 rows, unchanged.",0.4
-fred/DFII10,same,"6002 rows, unchanged.",0.5
-fred/T10YIE,same,"6003 rows, unchanged.",0.4
+fred/T10Y3M,same,"11251 rows, unchanged.",0.6
+fred/DFII10,same,"6002 rows, unchanged.",0.3
+fred/T10YIE,same,"6003 rows, unchanged.",0.3
 fred/NFCI,same,"2921 rows, unchanged.",0.3
-fred/ANFCI,same,"2921 rows, unchanged.",0.4
-fred/WALCL,same,"1255 rows, unchanged.",0.4
-fred/RRPONTSYD,same,"3399 rows, unchanged.",0.3
-fred/WTREGEN,same,"1255 rows, unchanged.",0.4
-fred/DTWEXBGS,same,"5259 rows, unchanged.",0.7
-fred/DCOILWTICO,same,"9575 rows, unchanged.",0.4
-fred/ICSA,same,"3130 rows, unchanged.",0.3
-bars/BTC=F sessions,same,"2285 rows, unchanged.",0.0
-bars/ETH=F sessions,same,"1497 rows, unchanged.",0.0
+fred/ANFCI,same,"2921 rows, unchanged.",0.3
+fred/WALCL,same,"1255 rows, unchanged.",0.3
+fred/RRPONTSYD,same,"3399 rows, unchanged.",0.4
+fred/WTREGEN,same,"1255 rows, unchanged.",0.3
+fred/DTWEXBGS,same,"5259 rows, unchanged.",0.4
+fred/DCOILWTICO,same,"9575 rows, unchanged.",0.3
+fred/ICSA,same,"3130 rows, unchanged.",0.4
+bars/BTC=F sessions,saved,2286 rows (+1). 240 values revised.,0.0
+bars/ETH=F sessions,saved,1498 rows (+1). 175 values revised.,0.0
 bars/QQQ,same,"6997 rows, unchanged.",0.0
 bars/SPY,same,"8539 rows, unchanged.",0.0
 bars/IWM,same,"6689 rows, unchanged.",0.0
@@ -93,9 +93,9 @@ bars/CORN,same,"4167 rows, unchanged.",0.0
 bars/SOYB,same,"3844 rows, unchanged.",0.0
 bars/WEAT,same,"3844 rows, unchanged.",0.0
 bars/CANE,same,"3844 rows, unchanged.",0.0
-bars/BTC-USD,saved,4490 rows (+0). 3 values revised.,0.0
-bars/ETH-USD,saved,3341 rows (+0). 3 values revised.,0.0
-bars/SOL-USD,saved,2458 rows (+0). 3 values revised.,0.0
+bars/BTC-USD,saved,4491 rows (+1).,0.0
+bars/ETH-USD,saved,3342 rows (+1).,0.0
+bars/SOL-USD,saved,2459 rows (+1).,0.0
 bars/^KS11,same,"7397 rows, unchanged.",0.0
 bars/000660.KS,same,"6746 rows, unchanged.",0.0
 bars/005930.KS,same,"6746 rows, unchanged.",0.0
@@ -232,11 +232,11 @@ bars/SRVR,same,"2169 rows, unchanged.",0.0
 bars/REZ,same,"4947 rows, unchanged.",0.0
 bars/SOCL,same,"3803 rows, unchanged.",0.0
 bars/ESPO,same,"2062 rows, unchanged.",0.0
-events/macro,same,"3235 rows, unchanged",5.8
-events/fomc,same,"58 rows, unchanged",0.2
-events/earnings,saved,1010 rows (12 upcoming),5.7
-events/auctions,same,"1474 rows, unchanged",1.1
-events/central_banks,FAIL,ValueError: central banks: ECB: RuntimeError; BoJ: RuntimeError; RBA: RuntimeError; BoC: RuntimeError,28.4
-events/eia,FAIL,RuntimeError: GET failed after 2 tries (HTTPError 403),5.3
-events/usda,same,"728 rows, unchanged",13.5
+events/macro,same,"3235 rows, unchanged",5.0
+events/fomc,same,"58 rows, unchanged",0.1
+events/earnings,saved,1010 rows (12 upcoming),6.5
+events/auctions,same,"1474 rows, unchanged",0.9
+events/central_banks,FAIL,ValueError: central banks: ECB: RuntimeError; BoJ: RuntimeError; RBA: RuntimeError; BoC: RuntimeError,28.6
+events/eia,FAIL,RuntimeError: GET failed after 2 tries (HTTPError 403),5.2
+events/usda,same,"728 rows, unchanged",6.0
 events/opec,warn,not collected: opec.org refuses automated requests (403); CL/RB/HO use the EIA petroleum report only,0.0
