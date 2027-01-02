@@ -145698,6 +145698,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-10,ZC,down,1,0,27148
 2026-11-10,ZC,up,1,1,27148
 2026-11-10,ZS,all,1,13,27148
+2026-11-10,ZS,up,1,0,27148
 2026-11-10,ZW,all,1,35,27148
 2026-11-10,ZW,down,1,4,27148
 2026-11-10,ZW,up,1,17,27148
@@ -145722,6 +145723,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-11,ZC,down,1,1,21325
 2026-11-11,ZC,up,1,37,21325
 2026-11-11,ZS,all,1,9,21325
+2026-11-11,ZS,up,1,0,21325
 2026-11-11,ZW,all,1,19,21325
 2026-11-11,ZW,down,1,1,21325
 2026-11-11,ZW,up,1,3,21325
@@ -145746,6 +145748,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-12,ZC,down,1,1,21707
 2026-11-12,ZC,up,1,0,21707
 2026-11-12,ZS,all,1,8,21707
+2026-11-12,ZS,up,1,1,21707
 2026-11-12,ZW,all,1,17,21707
 2026-11-12,ZW,down,1,1,21707
 2026-11-12,ZW,up,1,4,21707
@@ -145770,6 +145773,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-13,ZC,down,1,0,5213
 2026-11-13,ZC,up,1,0,5213
 2026-11-13,ZS,all,1,1,5213
+2026-11-13,ZS,up,1,0,5213
 2026-11-13,ZW,all,1,3,5213
 2026-11-13,ZW,down,1,0,5213
 2026-11-13,ZW,up,1,0,5213
@@ -145794,6 +145798,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-14,ZC,down,1,0,3545
 2026-11-14,ZC,up,1,0,3545
 2026-11-14,ZS,all,1,4,3545
+2026-11-14,ZS,up,1,0,3545
 2026-11-14,ZW,all,1,3,3545
 2026-11-14,ZW,down,1,0,3545
 2026-11-14,ZW,up,1,1,3545
@@ -145818,6 +145823,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-15,ZC,down,1,0,1819
 2026-11-15,ZC,up,1,0,1819
 2026-11-15,ZS,all,1,1,1819
+2026-11-15,ZS,up,1,0,1819
 2026-11-15,ZW,all,1,1,1819
 2026-11-15,ZW,down,1,0,1819
 2026-11-15,ZW,up,1,0,1819
@@ -145842,6 +145848,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-16,ZC,down,1,0,2280
 2026-11-16,ZC,up,1,0,2280
 2026-11-16,ZS,all,1,0,2280
+2026-11-16,ZS,up,1,0,2280
 2026-11-16,ZW,all,1,2,2280
 2026-11-16,ZW,down,1,0,2280
 2026-11-16,ZW,up,1,1,2280
@@ -145867,6 +145874,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-18,ZC,down,1,0,3083
 2026-11-18,ZC,up,1,0,3083
 2026-11-18,ZS,all,1,1,3083
+2026-11-18,ZS,up,1,0,3083
 2026-11-18,ZW,all,1,1,3083
 2026-11-18,ZW,down,1,0,3083
 2026-11-18,ZW,up,1,1,3083
@@ -145891,6 +145899,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-19,ZC,down,1,0,7959
 2026-11-19,ZC,up,1,0,7959
 2026-11-19,ZS,all,1,2,7959
+2026-11-19,ZS,up,1,0,7959
 2026-11-19,ZW,all,1,7,7959
 2026-11-19,ZW,down,1,0,7959
 2026-11-19,ZW,up,1,0,7959
@@ -145915,6 +145924,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-20,ZC,down,1,0,29934
 2026-11-20,ZC,up,1,2,29934
 2026-11-20,ZS,all,1,27,29934
+2026-11-20,ZS,up,1,1,29934
 2026-11-20,ZW,all,1,17,29934
 2026-11-20,ZW,down,1,0,29934
 2026-11-20,ZW,up,1,2,29934
@@ -145939,6 +145949,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-21,ZC,down,1,0,15238
 2026-11-21,ZC,up,1,2,15238
 2026-11-21,ZS,all,1,4,15238
+2026-11-21,ZS,up,1,0,15238
 2026-11-21,ZW,all,1,14,15238
 2026-11-21,ZW,down,1,0,15238
 2026-11-21,ZW,up,1,0,15238
@@ -145963,6 +145974,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-22,ZC,down,1,0,17835
 2026-11-22,ZC,up,1,2,17835
 2026-11-22,ZS,all,1,3,17835
+2026-11-22,ZS,up,1,1,17835
 2026-11-22,ZW,all,1,11,17835
 2026-11-22,ZW,down,1,0,17835
 2026-11-22,ZW,up,1,1,17835
@@ -145987,6 +145999,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-23,ZC,down,1,0,8004
 2026-11-23,ZC,up,1,1,8004
 2026-11-23,ZS,all,1,5,8004
+2026-11-23,ZS,up,1,1,8004
 2026-11-23,ZW,all,1,8,8004
 2026-11-23,ZW,down,1,0,8004
 2026-11-23,ZW,up,1,1,8004
@@ -146011,6 +146024,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-24,ZC,down,1,2,53231
 2026-11-24,ZC,up,1,6,53231
 2026-11-24,ZS,all,1,27,53231
+2026-11-24,ZS,up,1,3,53231
 2026-11-24,ZW,all,1,47,53231
 2026-11-24,ZW,down,1,1,53231
 2026-11-24,ZW,up,1,30,53231
@@ -146035,6 +146049,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-25,ZC,down,1,1,40220
 2026-11-25,ZC,up,1,2,40220
 2026-11-25,ZS,all,1,48,40220
+2026-11-25,ZS,up,1,0,40220
 2026-11-25,ZW,all,1,25,40220
 2026-11-25,ZW,down,1,1,40220
 2026-11-25,ZW,up,1,5,40220
@@ -146059,6 +146074,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-26,ZC,down,1,1,43436
 2026-11-26,ZC,up,1,2,43436
 2026-11-26,ZS,all,1,9,43436
+2026-11-26,ZS,up,1,0,43436
 2026-11-26,ZW,all,1,31,43436
 2026-11-26,ZW,down,1,1,43436
 2026-11-26,ZW,up,1,3,43436
@@ -146083,6 +146099,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-27,ZC,down,1,0,27412
 2026-11-27,ZC,up,1,2,27412
 2026-11-27,ZS,all,1,6,27412
+2026-11-27,ZS,up,1,0,27412
 2026-11-27,ZW,all,1,27,27412
 2026-11-27,ZW,down,1,0,27412
 2026-11-27,ZW,up,1,2,27412
@@ -146107,6 +146124,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-28,ZC,down,1,1,69718
 2026-11-28,ZC,up,1,3,69718
 2026-11-28,ZS,all,1,10,69718
+2026-11-28,ZS,up,1,1,69718
 2026-11-28,ZW,all,1,34,69718
 2026-11-28,ZW,down,1,1,69718
 2026-11-28,ZW,up,1,8,69718
@@ -146131,6 +146149,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-29,ZC,down,1,1,68796
 2026-11-29,ZC,up,1,2,68796
 2026-11-29,ZS,all,1,18,68796
+2026-11-29,ZS,up,1,0,68796
 2026-11-29,ZW,all,1,30,68796
 2026-11-29,ZW,down,1,0,68796
 2026-11-29,ZW,up,1,3,68796
@@ -146155,6 +146174,7 @@ date,market,search,list_version,articles,all_articles
 2026-11-30,ZC,down,1,0,33075
 2026-11-30,ZC,up,1,0,33075
 2026-11-30,ZS,all,1,6,33075
+2026-11-30,ZS,up,1,0,33075
 2026-11-30,ZW,all,1,28,33075
 2026-11-30,ZW,down,1,0,33075
 2026-11-30,ZW,up,1,5,33075
@@ -146179,6 +146199,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-01,ZC,down,1,0,20209
 2026-12-01,ZC,up,1,2,20209
 2026-12-01,ZS,all,1,9,20209
+2026-12-01,ZS,up,1,0,20209
 2026-12-01,ZW,all,1,22,20209
 2026-12-01,ZW,down,1,2,20209
 2026-12-01,ZW,up,1,8,20209
@@ -146203,6 +146224,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-02,ZC,down,1,0,24292
 2026-12-02,ZC,up,1,0,24292
 2026-12-02,ZS,all,1,1,24292
+2026-12-02,ZS,up,1,0,24292
 2026-12-02,ZW,all,1,16,24292
 2026-12-02,ZW,down,1,0,24292
 2026-12-02,ZW,up,1,3,24292
@@ -146233,6 +146255,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-03,ZC,up,1,2,13525
 2026-12-03,ZS,all,1,2,13525
 2026-12-03,ZS,down,1,0,0
+2026-12-03,ZS,up,1,0,13525
 2026-12-03,ZW,all,1,12,13525
 2026-12-03,ZW,down,1,0,13525
 2026-12-03,ZW,up,1,3,13525
@@ -146267,6 +146290,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-04,ZC,up,1,1,17797
 2026-12-04,ZS,all,1,5,17797
 2026-12-04,ZS,down,1,0,0
+2026-12-04,ZS,up,1,0,17797
 2026-12-04,ZW,all,1,7,17797
 2026-12-04,ZW,down,1,0,17797
 2026-12-04,ZW,up,1,0,17797
@@ -146302,6 +146326,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-05,ZC,up,1,0,4943
 2026-12-05,ZS,all,1,1,4943
 2026-12-05,ZS,down,1,0,0
+2026-12-05,ZS,up,1,0,4943
 2026-12-05,ZW,all,1,2,4943
 2026-12-05,ZW,down,1,0,4943
 2026-12-05,ZW,up,1,1,4943
@@ -146341,6 +146366,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-06,ZC,up,1,0,3299
 2026-12-06,ZS,all,1,0,3299
 2026-12-06,ZS,down,1,0,0
+2026-12-06,ZS,up,1,0,3299
 2026-12-06,ZW,all,1,0,3299
 2026-12-06,ZW,down,1,0,3299
 2026-12-06,ZW,up,1,0,3299
@@ -146380,6 +146406,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-07,ZC,up,1,0,2896
 2026-12-07,ZS,all,1,0,2896
 2026-12-07,ZS,down,1,0,0
+2026-12-07,ZS,up,1,0,2896
 2026-12-07,ZW,all,1,7,2896
 2026-12-07,ZW,down,1,0,2896
 2026-12-07,ZW,up,1,0,2896
@@ -146419,6 +146446,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-08,ZC,up,1,2,3965
 2026-12-08,ZS,all,1,4,3965
 2026-12-08,ZS,down,1,0,0
+2026-12-08,ZS,up,1,0,3965
 2026-12-08,ZW,all,1,4,3965
 2026-12-08,ZW,down,1,0,3965
 2026-12-08,ZW,up,1,2,3965
@@ -146458,6 +146486,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-09,ZC,up,1,1,6492
 2026-12-09,ZS,all,1,7,6492
 2026-12-09,ZS,down,1,0,0
+2026-12-09,ZS,up,1,1,6492
 2026-12-09,ZW,all,1,7,6492
 2026-12-09,ZW,down,1,0,6492
 2026-12-09,ZW,up,1,1,6492
@@ -146498,6 +146527,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-10,ZC,up,1,0,4979
 2026-12-10,ZS,all,1,2,4979
 2026-12-10,ZS,down,1,0,0
+2026-12-10,ZS,up,1,0,4979
 2026-12-10,ZW,all,1,0,4979
 2026-12-10,ZW,down,1,0,4979
 2026-12-10,ZW,up,1,0,4979
@@ -146546,6 +146576,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-12,ZC,up,1,0,1545
 2026-12-12,ZS,all,1,1,1545
 2026-12-12,ZS,down,1,0,0
+2026-12-12,ZS,up,1,0,1545
 2026-12-12,ZW,all,1,3,1545
 2026-12-12,ZW,down,1,0,1545
 2026-12-12,ZW,up,1,1,1545
@@ -146587,6 +146618,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-13,ZC,up,1,0,3494
 2026-12-13,ZS,all,1,1,3494
 2026-12-13,ZS,down,1,0,0
+2026-12-13,ZS,up,1,0,3494
 2026-12-13,ZW,all,1,3,3494
 2026-12-13,ZW,down,1,0,3494
 2026-12-13,ZW,up,1,0,3494
@@ -146627,6 +146659,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-14,ZC,down,1,0,2812
 2026-12-14,ZC,up,1,0,2812
 2026-12-14,ZS,all,1,0,2812
+2026-12-14,ZS,up,1,0,2812
 2026-12-14,ZW,all,1,1,2812
 2026-12-14,ZW,down,1,0,2812
 2026-12-14,ZW,up,1,0,2812
@@ -146667,6 +146700,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-15,ZC,down,1,0,3080
 2026-12-15,ZC,up,1,0,3080
 2026-12-15,ZS,all,1,0,3080
+2026-12-15,ZS,up,1,0,3080
 2026-12-15,ZW,all,1,8,3080
 2026-12-15,ZW,down,1,0,3080
 2026-12-15,ZW,up,1,1,3080
@@ -146707,6 +146741,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-16,ZC,down,1,0,8983
 2026-12-16,ZC,up,1,0,8983
 2026-12-16,ZS,all,1,1,8983
+2026-12-16,ZS,up,1,0,8983
 2026-12-16,ZW,all,1,1,8983
 2026-12-16,ZW,down,1,0,8983
 2026-12-16,ZW,up,1,0,8983
@@ -146747,6 +146782,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-17,ZC,down,1,0,4068
 2026-12-17,ZC,up,1,0,4068
 2026-12-17,ZS,all,1,0,4068
+2026-12-17,ZS,up,1,0,4068
 2026-12-17,ZW,all,1,5,4068
 2026-12-17,ZW,down,1,0,4068
 2026-12-17,ZW,up,1,0,4068
@@ -146795,6 +146831,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-19,ZC,down,1,0,2854
 2026-12-19,ZC,up,1,1,2854
 2026-12-19,ZS,all,1,1,2854
+2026-12-19,ZS,up,1,0,2854
 2026-12-19,ZW,all,1,2,2854
 2026-12-19,ZW,down,1,0,2854
 2026-12-19,ZW,up,1,1,2854
@@ -146830,6 +146867,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-20,SB,all,1,2,3518
 2026-12-20,SB,down,1,0,3518
 2026-12-20,SB,up,1,2,3518
+2026-12-20,ZS,up,1,0,3518
 2026-12-20,ZW,down,1,0,3518
 2026-12-21,BTC,all,1,10,6528
 2026-12-21,BTC,down,1,2,6528
@@ -146848,6 +146886,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-21,NG,all,1,14,6528
 2026-12-21,NG,down,1,1,6528
 2026-12-21,NG,up,1,0,0
+2026-12-21,ZS,up,1,0,6528
 2026-12-22,BTC,all,1,13,6661
 2026-12-22,BTC,down,1,1,6661
 2026-12-22,BTC,up,1,0,6661
@@ -146864,6 +146903,7 @@ date,market,search,list_version,articles,all_articles
 2026-12-22,NG,all,1,21,10308
 2026-12-22,NG,down,1,0,10308
 2026-12-22,NG,up,1,0,0
+2026-12-22,ZS,up,1,0,10308
 2026-12-23,CC,down,1,0,0
 2026-12-23,CC,up,1,0,3005
 2026-12-23,CT,all,1,7,3005
